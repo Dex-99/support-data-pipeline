@@ -1,0 +1,617 @@
+ticket_id,created_at,resolved_at,updated_at,channel,category,agent,csat,contacts,escalated,notes
+T00231,2026-10-17T15:20:00Z,2026-10-18 00:24,18/10/2026 00:24,Email,coverage,M. Iyer,2,2,N,Callback requested on +91 98450 12345.
+T00361,2026-10-03T07:57:00Z,,2026-10-03T07:57:00Z,phone,coverage,M. Iyer,4,1,N,"Duplicate premium charge, refund raised."
+T00497,2026-10-02 09:56,02/10/2026 10:04,2026-10-02 10:04,chat,claims,S. Pai,4,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00535,2026-10-21 06:08,21/10/2026 06:21,21/10/2026 06:21,chat,coverage,K. Rao,N/A,3,FALSE,Explained EOB line items.
+T00073,13/10/2026 08:11,2026-10-13 11:22,2026-10-14T11:22:28Z,email,claims,D. Shetty,5,3,N,Survey received.
+T00279,2026-10-12T11:15:00Z,2026-10-12T11:36:47Z,2026-10-12 11:36,chat,billing,M. Iyer,5,1,FALSE,Follow-up sent to member.rk@example.com.
+T00001,2026-10-07 20:46,07/10/2026 20:51,07/10/2026 20:51,CHAT,coverage,A. Nair,3,1,N,Explained EOB line items.
+T00103,11/10/2026 15:07,2026-10-11T15:11:54Z,2026-10-11 15:11,phone,claims,M. Iyer,N/A,1,FALSE,Callback requested on +91 98450 12345.
+T00302,31/10/2026 08:13,2026-10-31T08:37:54Z,2026-10-31 08:37,Chat ,coverage,M. Iyer,1,3,no,Explained out-of-network rules.
+T00029,2026-10-06T12:54:00Z,2026-10-06 13:02,2026-10-06 13:02,Phone ,claims,K. Rao,N/A,3,no,Customer asked about claim status.
+T00440,2026-10-18 03:23,2026-10-18 03:47,2026-10-18T03:47:10Z,chat,access,K. Rao,3,1,FALSE,Reset link sent after verification.
+T00043,2026-10-28 11:02,2026-10-28 11:16,2026-10-28 11:16,Chat ,coverage,M. Iyer,4,1,FALSE,Explained out-of-network rules.
+T00379,2026-10-15 13:27,2026-10-15 13:44,15/10/2026 13:44,Chat ,coverage,S. Pai,,1,FALSE,Follow-up sent to member.rk@example.com.
+T00368,2026-10-15T13:12:00Z,15/10/2026 13:17,15/10/2026 13:17,Phone ,coverage,M. Iyer,1,2,no,"Duplicate premium charge, refund raised."
+T00517,2026-10-14 21:10,15/10/2026 02:34,15/10/2026 02:34,email,coverage,S. Pai,4,1,N,"Duplicate premium charge, refund raised."
+T00399,2026-10-29 23:37,2026-10-29 23:59,29/10/2026 23:59,CHAT,billing,R. Kamath,,1,no,Explained EOB line items.
+T00598,19/10/2026 18:08,19/10/2026 18:22,2026-10-19 18:22,phone,billing,R. Kamath,,1,no,Customer asked about claim status.
+T00377,2026-10-01 06:11,2026-10-01T06:27:32Z,2026-10-01 06:27,Phone ,billing,K. Rao,,2,FALSE,Explained EOB line items.
+T00474,04/10/2026 17:07,04/10/2026 17:26,04/10/2026 17:26,chat,access,S. Pai,2,3,FALSE,Callback requested on +91 98450 12345.
+T00040,28/10/2026 07:02,28/10/2026 07:11,2026-10-28T07:11:19Z,chat,access,A. Nair,,1,FALSE,"Duplicate premium charge, refund raised."
+T00369,2026-10-16 11:51,2026-10-16T11:54:57Z,2026-10-16 11:54,phone,billing,M. Iyer,,2,FALSE,Customer asked about claim status.
+T00356,2026-10-11T07:11:00Z,2026-10-11T07:22:06Z,11/10/2026 07:22,chat,access,A. Nair,4,1,FALSE,Callback requested on +91 98450 12345.
+T00414,15/10/2026 00:59,,2026-10-15 00:59,email,access,D. Shetty,,1,FALSE,Follow-up sent to member.rk@example.com.
+T00509,2026-10-11T17:57:00Z,11/10/2026 19:24,2026-10-11T19:24:05Z,Email,claims,D. Shetty,,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00490,2026-10-18 08:23,2026-10-18 08:37,18/10/2026 08:37,phone,access,R. Kamath,1,3,no,Callback requested on +91 98450 12345.
+T00342,2026-10-14T03:37:00Z,2026-10-14T03:44:40Z,2026-10-14T03:44:40Z,chat,billing,R. Kamath,N/A,1,N,Explained out-of-network rules.
+T00424,2026-10-17T03:27:00Z,2026-10-17T03:43:20Z,2026-10-17 03:43,CHAT,billing,A. Nair,4,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00334,21/10/2026 14:48,2026-10-21 14:54,2026-10-21T14:54:03Z,chat,billing,A. Nair,3,2,TRUE,Customer asked about claim status.
+T00432,2026-10-05 11:23,2026-10-05T11:44:57Z,05/10/2026 11:44,CHAT,coverage,R. Kamath,4,1,FALSE,Explained EOB line items.
+T00022,2026-10-24 14:10,2026-10-24T14:24:07Z,24/10/2026 14:24,CHAT,access,R. Kamath,,2,Y,Explained EOB line items.
+T00012,2026-10-05T14:49:00Z,05/10/2026 21:08,05/10/2026 21:08,Email,billing,A. Nair,5,1,N,Explained out-of-network rules.
+T00345,16/10/2026 11:24,2026-10-16 18:38,2026-10-16 18:38,email,claims,R. Kamath,3,1,no,Follow-up sent to member.rk@example.com.
+T00545,13/10/2026 09:36,13/10/2026 09:44,2026-10-13 09:44,CHAT,access,D. Shetty,5,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00097,2026-10-18T11:15:00Z,2026-10-18T11:21:05Z,18/10/2026 11:21,Phone ,billing,M. Iyer,5,1,N,Reset link sent after verification.
+T00268,2026-10-08 19:50,2026-10-08T20:03:26Z,2026-10-08T20:03:26Z,chat,billing,M. Iyer,2,2,Y,Explained EOB line items.
+T00415,2026-10-27 17:13,,27/10/2026 17:13,Chat ,billing,R. Kamath,N/A,2,N,Callback requested on +91 98450 12345.
+T00289,2026-10-08 08:48,08/10/2026 09:02,2026-10-08T09:02:24Z,CHAT,billing,R. Kamath,,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00404,2026-10-05T08:08:00Z,2026-10-05 08:32,05/10/2026 08:32,CHAT,coverage,A. Nair,4,1,no,"Duplicate premium charge, refund raised."
+T00051,2026-10-13 08:01,2026-10-13 08:13,13/10/2026 08:13,chat,claims,D. Shetty,5,1,no,Explained out-of-network rules.
+T00212,16/10/2026 12:53,2026-10-16T13:07:02Z,16/10/2026 13:07,phone,billing,A. Nair,4,1,FALSE,Callback requested on +91 98450 12345.
+T00188,2026-10-22T03:19:00Z,2026-10-22T03:35:14Z,22/10/2026 03:35,Phone ,coverage,M. Iyer,N/A,1,N,Explained out-of-network rules.
+T00034,2026-10-02 13:37,2026-10-02 13:47,2026-10-02T13:47:30Z,Chat ,claims,A. Nair,4,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00419,2026-10-05 12:20,2026-10-05 12:34,05/10/2026 12:34,Chat ,coverage,M. Iyer,4,1,N,Customer asked about claim status.
+T00418,2026-10-19 23:00,20/10/2026 03:35,2026-10-20T03:35:30Z,email,billing,D. Shetty,5,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00325,2026-10-04T02:11:00Z,2026-10-04 05:34,2026-10-04T05:34:13Z,Email,billing,M. Iyer,,1,TRUE,Customer shared card 4111 1111 1111 1111 in chat.
+T00313,2026-10-30T01:33:00Z,2026-10-30 05:58,2026-10-30 05:58,Email,billing,K. Rao,5,1,FALSE,Reset link sent after verification.
+T00548,2026-10-19 14:15,19/10/2026 14:26,19/10/2026 14:26,Phone ,billing,K. Rao,,1,FALSE,Callback requested on +91 98450 12345.
+T00213,2026-10-17T04:33:00Z,17/10/2026 04:53,2026-10-17 04:53,chat,billing,R. Kamath,,3,no,Explained EOB line items.
+T00422,2026-10-08 01:42,08/10/2026 01:48,2026-10-08 01:48,phone,billing,S. Pai,,2,TRUE,Callback requested on +91 98450 12345.
+T00437,08/10/2026 16:50,08/10/2026 17:00,2026-10-08T17:00:55Z,phone,billing,R. Kamath,,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00233,18/10/2026 02:13,2026-10-18 08:40,18/10/2026 08:40,email,billing,M. Iyer,,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00518,2026-10-28T16:27:00Z,28/10/2026 16:35,28/10/2026 16:35,CHAT,billing,M. Iyer,3,1,no,Customer asked about claim status.
+T00291,2026-10-12T20:13:00Z,12/10/2026 20:20,2026-10-12T20:20:47Z,phone,access,K. Rao,5,1,no,Customer asked about claim status.
+T00255,2026-10-14 09:06,14/10/2026 09:20,2026-10-14 09:20,phone,access,K. Rao,,1,FALSE,Explained out-of-network rules.
+T00550,05/10/2026 10:25,05/10/2026 14:02,2026-10-05 14:02,Email,coverage,K. Rao,,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00537,2026-10-12 09:31,2026-10-12 09:48,12/10/2026 09:48,chat,claims,R. Kamath,N/A,1,TRUE,Reset link sent after verification.
+T00110,2026-10-15 22:19,2026-10-15T22:27:49Z,15/10/2026 22:27,phone,claims,A. Nair,1,3,TRUE,Explained out-of-network rules.
+T00271,25/10/2026 09:26,25/10/2026 09:36,2026-10-25T09:36:48Z,CHAT,billing,K. Rao,,1,Y,"Duplicate premium charge, refund raised."
+T00103,11/10/2026 15:07,2026-10-11T15:11:54Z,2026-10-12T15:11:54Z,phone,claims,M. Iyer,5,1,FALSE,Survey received.
+T00276,2026-10-16 01:36,2026-10-16T01:40:00Z,2026-10-16T01:40:00Z,phone,billing,A. Nair,2,2,Y,Customer asked about claim status.
+T00420,2026-10-09 09:53,2026-10-09 10:10,2026-10-09 10:10,phone,billing,R. Kamath,,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00091,2026-10-28 21:45,28/10/2026 21:52,28/10/2026 21:52,Phone ,claims,D. Shetty,5,1,no,Explained EOB line items.
+T00105,2026-10-08T02:22:00Z,2026-10-08 02:35,2026-10-08 02:35,phone,claims,D. Shetty,4,1,N,"Duplicate premium charge, refund raised."
+T00283,09/10/2026 09:05,09/10/2026 12:44,09/10/2026 12:44,email,billing,S. Pai,5,1,FALSE,"Duplicate premium charge, refund raised."
+T00405,2026-10-06T15:26:00Z,2026-10-06 20:15,2026-10-06T20:15:29Z,email,claims,D. Shetty,3,2,FALSE,Reset link sent after verification.
+T00056,2026-10-31T16:41:00Z,31/10/2026 17:57,31/10/2026 17:57,email,billing,D. Shetty,5,1,no,"Duplicate premium charge, refund raised."
+T00166,2026-10-21T00:29:00Z,21/10/2026 00:43,2026-10-21 00:43,Phone ,claims,D. Shetty,3,3,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00225,2026-10-27 04:34,27/10/2026 04:39,27/10/2026 04:39,Phone ,billing,D. Shetty,5,1,N,Explained out-of-network rules.
+T00065,2026-10-15 13:01,2026-10-15T13:21:27Z,2026-10-15 13:21,CHAT,claims,M. Iyer,,1,FALSE,Callback requested on +91 98450 12345.
+T00228,2026-10-17T11:06:00Z,2026-10-17T11:21:18Z,17/10/2026 11:21,CHAT,claims,D. Shetty,4,1,no,Customer asked about claim status.
+T00592,2026-10-25T08:01:00Z,2026-10-25 10:28,2026-10-25 10:28,email,billing,A. Nair,4,1,FALSE,Customer asked about claim status.
+T00508,2026-10-21 15:07,2026-10-21 15:29,21/10/2026 15:29,Chat ,access,S. Pai,5,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00492,15/10/2026 23:54,,2026-10-15T23:54:00Z,CHAT,claims,K. Rao,,3,no,Explained EOB line items.
+T00527,24/10/2026 07:29,2026-10-24T07:51:24Z,24/10/2026 07:51,Chat ,claims,R. Kamath,,3,N,Reset link sent after verification.
+T00068,20/10/2026 23:56,2026-10-21 00:05,2026-10-21T00:05:09Z,Chat ,billing,R. Kamath,,2,N,Explained EOB line items.
+T00465,2026-10-07T18:23:00Z,08/10/2026 03:24,2026-10-08T03:24:30Z,email,billing,M. Iyer,,1,FALSE,Explained EOB line items.
+T00079,2026-10-18T17:07:00Z,18/10/2026 21:51,2026-10-18 21:51,email,claims,M. Iyer,3,1,no,Explained EOB line items.
+T00429,20/10/2026 02:53,20/10/2026 03:02,2026-10-20 03:02,Phone ,claims,D. Shetty,,1,N,Callback requested on +91 98450 12345.
+T00411,07/10/2026 19:08,07/10/2026 19:28,2026-10-07T19:28:44Z,Chat ,billing,A. Nair,,1,FALSE,Customer asked about claim status.
+T00057,2026-10-14 07:03,14/10/2026 07:17,14/10/2026 07:17,chat,billing,A. Nair,2,3,FALSE,Explained out-of-network rules.
+T00259,2026-10-27 13:38,2026-10-27T13:54:57Z,2026-10-27 13:54,phone,claims,M. Iyer,5,1,FALSE,Callback requested on +91 98450 12345.
+T00125,2026-10-01T06:47:00Z,,2026-10-01T06:47:00Z,chat,coverage,M. Iyer,N/A,1,FALSE,Reset link sent after verification.
+T00107,2026-10-20T20:48:00Z,2026-10-20 20:58,20/10/2026 20:58,Phone ,claims,D. Shetty,4,1,FALSE,Follow-up sent to member.rk@example.com.
+T00363,28/10/2026 11:47,2026-10-28 12:06,2026-10-28T12:06:56Z,Chat ,claims,S. Pai,5,1,N,Customer asked about claim status.
+T00509,2026-10-11T17:57:00Z,11/10/2026 19:24,12/10/2026 19:24,Email,claims,D. Shetty,5,1,no,Survey received.
+T00423,2026-10-26T10:37:00Z,2026-10-26 10:48,26/10/2026 10:48,Phone ,coverage,D. Shetty,3,1,no,Reset link sent after verification.
+T00430,08/10/2026 21:01,2026-10-08T21:13:58Z,08/10/2026 21:13,chat,billing,R. Kamath,,2,no,Customer asked about claim status.
+T00162,2026-10-03 17:54,2026-10-03T18:18:04Z,2026-10-03 18:18,chat,claims,S. Pai,3,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00333,03/10/2026 17:25,03/10/2026 17:40,03/10/2026 17:40,chat,billing,M. Iyer,,1,FALSE,Reset link sent after verification.
+T00493,08/10/2026 00:01,2026-10-08T00:09:48Z,2026-10-08T00:09:48Z,Chat ,billing,S. Pai,,2,N,Reset link sent after verification.
+T00235,2026-10-12T08:46:00Z,12/10/2026 08:59,2026-10-12 08:59,Phone ,claims,M. Iyer,3,1,N,Follow-up sent to member.rk@example.com.
+T00367,2026-10-07T20:25:00Z,07/10/2026 20:31,2026-10-07T20:31:47Z,Phone ,access,A. Nair,N/A,1,no,Reset link sent after verification.
+T00507,2026-10-02 23:53,,02/10/2026 23:53,chat,claims,K. Rao,2,2,no,Reset link sent after verification.
+T00008,10/10/2026 22:20,2026-10-10T22:26:42Z,10/10/2026 22:26,chat,billing,K. Rao,,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00193,2026-10-03T11:18:00Z,2026-10-03T13:45:24Z,03/10/2026 13:45,Email,access,K. Rao,1,2,FALSE,Reset link sent after verification.
+T00149,2026-10-10 04:13,2026-10-10 04:26,2026-10-10T04:26:04Z,CHAT,billing,S. Pai,,1,N,Customer asked about claim status.
+T00282,2026-10-22T04:55:00Z,2026-10-22 05:02,2026-10-22 05:02,Phone ,billing,K. Rao,N/A,1,FALSE,Customer asked about claim status.
+T00164,22/10/2026 17:56,2026-10-22 21:22,22/10/2026 21:22,Email,billing,K. Rao,N/A,1,N,Callback requested on +91 98450 12345.
+T00538,2026-10-13 04:08,2026-10-13T10:11:57Z,2026-10-13 10:11,Email,billing,R. Kamath,,2,Y,Explained out-of-network rules.
+T00452,2026-10-05 14:00,2026-10-05 14:07,2026-10-05 14:07,Chat ,coverage,D. Shetty,,1,FALSE,"Duplicate premium charge, refund raised."
+T00594,2026-10-20 06:13,20/10/2026 16:11,2026-10-20 16:11,Email,access,K. Rao,5,1,N,Follow-up sent to member.rk@example.com.
+T00009,2026-10-19 21:36,2026-10-19 21:49,19/10/2026 21:49,phone,claims,R. Kamath,N/A,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00584,02/10/2026 16:08,2026-10-02 16:29,2026-10-02T16:29:20Z,Chat ,claims,S. Pai,,1,FALSE,Explained out-of-network rules.
+T00330,18/10/2026 07:54,18/10/2026 07:58,2026-10-18 07:58,CHAT,claims,A. Nair,2,2,N,Follow-up sent to member.rk@example.com.
+T00575,02/10/2026 15:58,2026-10-02 18:15,02/10/2026 18:15,Email,coverage,D. Shetty,2,3,TRUE,"Duplicate premium charge, refund raised."
+T00561,2026-10-21 16:14,2026-10-21T19:26:59Z,21/10/2026 19:26,email,billing,K. Rao,N/A,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00297,2026-10-11 20:44,2026-10-11T21:00:28Z,2026-10-11T21:00:28Z,phone,coverage,D. Shetty,5,2,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00275,2026-10-15 10:46,15/10/2026 10:58,2026-10-15 10:58,chat,claims,K. Rao,5,1,N,"Duplicate premium charge, refund raised."
+T00104,2026-10-22 01:53,22/10/2026 02:13,22/10/2026 02:13,Chat ,claims,D. Shetty,3,1,FALSE,Reset link sent after verification.
+T00391,2026-10-25 03:08,2026-10-25T12:14:06Z,2026-10-25T12:14:06Z,email,access,S. Pai,,1,FALSE,Follow-up sent to member.rk@example.com.
+T00385,2026-10-01T21:39:00Z,2026-10-02T03:12:13Z,2026-10-02T03:12:13Z,Email,coverage,S. Pai,,1,N,Callback requested on +91 98450 12345.
+T00374,15/10/2026 23:23,2026-10-15T23:47:25Z,2026-10-15 23:47,CHAT,claims,K. Rao,3,2,Y,Explained EOB line items.
+T00258,2026-10-14T20:35:00Z,2026-10-14T20:46:59Z,14/10/2026 20:46,CHAT,claims,M. Iyer,,1,FALSE,Explained out-of-network rules.
+T00163,2026-10-12 01:51,2026-10-12T02:10:32Z,2026-10-12T02:10:32Z,CHAT,billing,S. Pai,,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00453,22/10/2026 14:52,2026-10-22 15:00,2026-10-22T15:00:03Z,Chat ,claims,R. Kamath,5,1,N,Follow-up sent to member.rk@example.com.
+T00151,09/10/2026 04:44,2026-10-09 04:52,2026-10-09 04:52,Chat ,billing,K. Rao,5,1,FALSE,"Duplicate premium charge, refund raised."
+T00358,2026-10-22T16:25:00Z,2026-10-22T16:39:37Z,2026-10-22 16:39,phone,billing,M. Iyer,4,1,no,Explained out-of-network rules.
+T00200,2026-10-02T06:13:00Z,,2026-10-02 06:13,Chat ,claims,A. Nair,4,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00448,2026-10-14 21:48,2026-10-14T21:56:42Z,2026-10-14T21:56:42Z,Chat ,billing,D. Shetty,3,3,no,Follow-up sent to member.rk@example.com.
+T00407,2026-10-11 19:08,11/10/2026 19:21,2026-10-11 19:21,Phone ,coverage,S. Pai,1,3,no,Customer asked about claim status.
+T00310,21/10/2026 18:31,2026-10-22 03:45,22/10/2026 03:45,email,access,D. Shetty,4,2,FALSE,"Duplicate premium charge, refund raised."
+T00443,2026-10-21T09:51:00Z,2026-10-21T11:54:33Z,2026-10-21T11:54:33Z,email,billing,K. Rao,3,3,yes,Explained EOB line items.
+T00021,2026-10-05 09:00,2026-10-02 09:00,2026-10-24T05:39:00Z,Email,claims,D. Shetty,3,1,Y,Customer asked about claim status.
+T00329,2026-10-06 22:04,2026-10-06T22:12:19Z,2026-10-06T22:12:19Z,Phone ,claims,A. Nair,4,1,N,Reset link sent after verification.
+T00433,21/10/2026 22:40,2026-10-22 01:11,2026-10-22T01:11:18Z,Email,claims,M. Iyer,2,1,N,Callback requested on +91 98450 12345.
+T00526,20/10/2026 01:48,2026-10-20T07:06:26Z,2026-10-20 07:06,email,coverage,M. Iyer,5,1,no,Reset link sent after verification.
+T00072,2026-10-10 06:10,,2026-10-10T06:10:00Z,chat,claims,R. Kamath,5,1,N,Reset link sent after verification.
+T00082,11/10/2026 01:31,,2026-10-11 01:31,phone,claims,S. Pai,2,2,TRUE,Explained out-of-network rules.
+T00174,2026-10-08 23:47,2026-10-09T08:46:52Z,09/10/2026 08:46,Email,access,R. Kamath,3,2,N,"Duplicate premium charge, refund raised."
+T00499,2026-10-20 11:02,2026-10-20 11:08,20/10/2026 11:08,Phone ,billing,M. Iyer,,1,no,Follow-up sent to member.rk@example.com.
+T00050,19/10/2026 18:52,2026-10-19 19:11,2026-10-19T19:11:39Z,chat,billing,R. Kamath,5,1,FALSE,"Duplicate premium charge, refund raised."
+T00314,2026-10-24T07:22:00Z,2026-10-24T12:42:35Z,2026-10-24 12:42,Email,coverage,R. Kamath,,1,FALSE,Explained EOB line items.
+T00543,2026-10-08T11:27:00Z,08/10/2026 11:49,08/10/2026 11:49,chat,billing,A. Nair,,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00409,18/10/2026 11:35,2026-10-18T11:48:27Z,2026-10-18 11:48,phone,billing,M. Iyer,N/A,2,no,Customer asked about claim status.
+T00144,15/10/2026 10:59,15/10/2026 11:22,15/10/2026 11:22,Chat ,access,M. Iyer,2,1,N,Callback requested on +91 98450 12345.
+T00426,2026-10-12 16:29,12/10/2026 16:42,2026-10-12T16:42:58Z,Phone ,billing,D. Shetty,,1,N,"Duplicate premium charge, refund raised."
+T00254,2026-10-20T20:21:00Z,2026-10-21 01:20,2026-10-21T01:20:57Z,email,coverage,K. Rao,5,1,no,Customer asked about claim status.
+T00556,2026-10-02T14:02:00Z,2026-10-02 14:18,2026-10-02T14:18:13Z,Phone ,access,D. Shetty,4,1,FALSE,Explained out-of-network rules.
+T00578,31/10/2026 15:08,2026-10-31 15:21,2026-10-31 15:21,Chat ,claims,A. Nair,2,2,no,Customer asked about claim status.
+T00347,20/10/2026 03:36,2026-10-20 08:33,20/10/2026 08:33,Email,claims,D. Shetty,,1,N,Reset link sent after verification.
+T00376,2026-10-07 23:20,2026-10-07T23:40:52Z,2026-10-07T23:40:52Z,Chat ,claims,M. Iyer,,1,N,Explained EOB line items.
+T00084,2026-10-25 03:41,,25/10/2026 03:41,Phone ,coverage,R. Kamath,4,3,FALSE,Follow-up sent to member.rk@example.com.
+T00209,2026-10-24T08:32:00Z,2026-10-24T08:43:30Z,2026-10-24T08:43:30Z,phone,coverage,A. Nair,N/A,1,FALSE,Explained EOB line items.
+T00208,06/10/2026 02:37,2026-10-06 11:04,2026-10-06T11:04:16Z,Email,claims,R. Kamath,3,1,FALSE,Explained EOB line items.
+T00397,14/10/2026 14:55,2026-10-14T21:37:57Z,2026-10-14T21:37:57Z,email,billing,D. Shetty,5,1,no,Explained out-of-network rules.
+T00199,2026-10-23T05:24:00Z,2026-10-23T11:03:33Z,23/10/2026 11:03,email,billing,D. Shetty,5,2,N,Explained EOB line items.
+T00352,2026-10-03T09:09:00Z,2026-10-03 12:08,2026-10-03 12:08,Email,access,D. Shetty,1,2,no,Follow-up sent to member.rk@example.com.
+T00533,2026-10-03 08:06,03/10/2026 08:16,03/10/2026 08:16,Chat ,claims,D. Shetty,5,1,yes,Explained out-of-network rules.
+T00100,2026-10-01 01:25,01/10/2026 04:39,2026-10-01T04:39:21Z,email,access,S. Pai,N/A,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00264,12/10/2026 17:50,12/10/2026 18:11,2026-10-12 18:11,CHAT,billing,D. Shetty,,2,no,"Duplicate premium charge, refund raised."
+T00272,2026-10-25T08:08:00Z,2026-10-25T08:24:21Z,2026-10-25 08:24,phone,billing,A. Nair,3,3,N,Reset link sent after verification.
+T00156,2026-10-09 21:05,2026-10-09T21:20:33Z,2026-10-09 21:20,phone,claims,A. Nair,,1,no,Explained EOB line items.
+T00570,11/10/2026 03:31,2026-10-11T03:47:16Z,2026-10-11 03:47,Chat ,billing,S. Pai,5,1,no,Explained out-of-network rules.
+T00416,2026-10-05T15:54:00Z,05/10/2026 16:13,2026-10-05 16:13,chat,billing,K. Rao,,1,no,Customer asked about claim status.
+T00343,2026-10-23T17:41:00Z,23/10/2026 17:57,2026-10-23T17:57:18Z,Chat ,coverage,M. Iyer,,2,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00063,2026-10-02T23:36:00Z,2026-10-03 06:54,2026-10-03 06:54,Email,claims,K. Rao,5,1,Y,Explained out-of-network rules.
+T00119,2026-10-06 07:46,2026-10-06T07:52:58Z,06/10/2026 07:52,phone,billing,K. Rao,,1,no,Reset link sent after verification.
+T00032,29/10/2026 22:39,2026-10-29 23:03,2026-10-29 23:03,Chat ,coverage,A. Nair,5,2,TRUE,Follow-up sent to member.rk@example.com.
+T00476,15/10/2026 23:27,2026-10-15 23:34,15/10/2026 23:34,Phone ,billing,D. Shetty,3,1,no,Customer asked about claim status.
+T00471,2026-10-28T20:22:00Z,2026-10-28 20:27,28/10/2026 20:27,Phone ,claims,S. Pai,,1,FALSE,"Duplicate premium charge, refund raised."
+T00344,11/10/2026 18:22,2026-10-11 18:39,2026-10-11T18:39:20Z,phone,billing,S. Pai,N/A,2,N,Explained out-of-network rules.
+T00445,02/10/2026 04:26,2026-10-02T08:28:27Z,02/10/2026 08:28,Email,coverage,S. Pai,N/A,1,FALSE,Explained EOB line items.
+T00308,2026-10-01 14:03,2026-10-01 14:22,2026-10-01T14:22:17Z,Chat ,claims,R. Kamath,2,1,N,Callback requested on +91 98450 12345.
+T00481,2026-10-26 18:54,2026-10-26 20:26,2026-10-26 20:26,email,claims,K. Rao,5,2,no,Callback requested on +91 98450 12345.
+T00450,2026-10-26 23:46,26/10/2026 23:51,26/10/2026 23:51,CHAT,billing,A. Nair,N/A,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00524,2026-10-06 18:04,,06/10/2026 18:04,Email,coverage,R. Kamath,4,1,no,Customer asked about claim status.
+T00382,2026-10-18T20:04:00Z,2026-10-18T20:17:46Z,2026-10-18T20:17:46Z,CHAT,coverage,D. Shetty,4,1,yes,Follow-up sent to member.rk@example.com.
+T00239,2026-10-09 03:29,09/10/2026 03:44,2026-10-09 03:44,chat,claims,K. Rao,5,1,FALSE,Explained EOB line items.
+T00590,16/10/2026 18:12,17/10/2026 00:03,2026-10-17T00:03:14Z,email,coverage,A. Nair,,3,FALSE,Follow-up sent to member.rk@example.com.
+T00087,07/10/2026 00:12,2026-10-07T00:28:51Z,2026-10-07 00:28,chat,billing,M. Iyer,N/A,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00585,2026-10-21T10:02:00Z,2026-10-21T10:16:41Z,2026-10-21T10:16:41Z,Chat ,billing,R. Kamath,5,1,FALSE,Callback requested on +91 98450 12345.
+T00558,11/10/2026 14:11,2026-10-11T14:24:23Z,2026-10-11T14:24:23Z,CHAT,billing,R. Kamath,3,2,no,Explained out-of-network rules.
+T00088,07/10/2026 02:03,2026-10-07 08:28,2026-10-07 08:28,Email,claims,D. Shetty,,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00512,2026-10-01 00:36,01/10/2026 03:52,2026-10-01T03:52:30Z,email,access,M. Iyer,5,1,FALSE,Reset link sent after verification.
+T00178,2026-10-01 13:38,2026-10-01T13:49:40Z,2026-10-01 13:49,phone,billing,S. Pai,N/A,1,N,Explained out-of-network rules.
+T00203,2026-10-02T19:37:00Z,02/10/2026 19:51,2026-10-02 19:51,chat,billing,S. Pai,5,1,Y,Customer asked about claim status.
+T00427,20/10/2026 16:02,2026-10-20 16:15,20/10/2026 16:15,Phone ,claims,R. Kamath,,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00577,2026-10-18T18:35:00Z,2026-10-18T18:56:32Z,2026-10-18T18:56:32Z,chat,access,M. Iyer,N/A,1,N,Customer asked about claim status.
+T00396,2026-10-07T01:55:00Z,07/10/2026 05:02,2026-10-07T05:02:40Z,Email,billing,S. Pai,2,2,N,Customer asked about claim status.
+T00532,2026-10-17 21:42,17/10/2026 21:58,2026-10-17 21:58,CHAT,claims,K. Rao,3,1,FALSE,Customer asked about claim status.
+T00266,2026-10-23T07:07:00Z,2026-10-23T07:26:45Z,2026-10-23T07:26:45Z,CHAT,claims,A. Nair,5,3,Y,Reset link sent after verification.
+T00038,2026-10-01T20:34:00Z,2026-10-01 20:47,2026-10-01T20:47:12Z,phone,claims,R. Kamath,4,1,N,Explained out-of-network rules.
+T00204,2026-10-20 04:04,20/10/2026 05:09,2026-10-20T05:09:44Z,Email,billing,D. Shetty,2,3,yes,"Duplicate premium charge, refund raised."
+T00580,2026-10-11T02:03:00Z,2026-10-11 05:38,2026-10-11T05:38:13Z,email,billing,D. Shetty,4,3,FALSE,Customer asked about claim status.
+T00483,19/10/2026 18:04,2026-10-19T18:08:17Z,19/10/2026 18:08,phone,billing,M. Iyer,,1,yes,Customer asked about claim status.
+T00403,2026-10-15 11:37,2026-10-15T13:42:36Z,15/10/2026 13:42,Email,billing,R. Kamath,,1,no,Reset link sent after verification.
+T00018,2026-10-04T20:45:00Z,04/10/2026 20:50,2026-10-04T20:50:33Z,phone,billing,S. Pai,3,1,N,Reset link sent after verification.
+T00116,2026-10-23T01:39:00Z,23/10/2026 08:12,2026-10-23 08:12,email,access,R. Kamath,1,1,no,Customer asked about claim status.
+T00458,2026-10-20 21:24,2026-10-20T21:34:57Z,2026-10-20 21:34,phone,access,R. Kamath,5,1,N,Explained out-of-network rules.
+T00140,2026-10-26 19:30,27/10/2026 04:47,2026-10-27 04:47,Email,billing,S. Pai,5,1,N,Reset link sent after verification.
+T00384,08/10/2026 02:50,08/10/2026 03:02,08/10/2026 03:02,CHAT,billing,M. Iyer,1,1,no,Callback requested on +91 98450 12345.
+T00218,28/10/2026 16:49,,28/10/2026 16:49,email,billing,R. Kamath,N/A,1,FALSE,Reset link sent after verification.
+T00237,2026-10-19 01:49,2026-10-19 05:32,2026-10-19T05:32:32Z,email,coverage,D. Shetty,1,1,N,Customer asked about claim status.
+T00176,26/10/2026 03:56,,2026-10-26T03:56:00Z,phone,claims,R. Kamath,1,2,no,Reset link sent after verification.
+T00147,16/10/2026 02:36,2026-10-16 02:41,2026-10-16 02:41,Chat ,access,A. Nair,4,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00020,2026-10-27T16:32:00Z,27/10/2026 16:43,2026-10-27T16:43:09Z,Phone ,coverage,K. Rao,5,1,FALSE,Reset link sent after verification.
+T00143,2026-10-12T15:28:00Z,2026-10-12T15:33:14Z,2026-10-12T15:33:14Z,chat,claims,M. Iyer,N/A,1,N,Explained EOB line items.
+T00451,2026-10-07T06:33:00Z,07/10/2026 06:45,07/10/2026 06:45,Phone ,claims,M. Iyer,,1,FALSE,Follow-up sent to member.rk@example.com.
+T00339,2026-10-18T00:26:00Z,2026-10-18T03:11:54Z,18/10/2026 03:11,Email,coverage,K. Rao,4,1,no,"Duplicate premium charge, refund raised."
+T00106,2026-10-07 20:53,08/10/2026 04:56,08/10/2026 04:56,email,access,A. Nair,2,1,N,Follow-up sent to member.rk@example.com.
+T00003,2026-10-07T01:27:00Z,2026-10-07T03:19:13Z,2026-10-07 03:19,Email,billing,S. Pai,N/A,1,N,Explained EOB line items.
+T00224,2026-10-03 04:05,2026-10-03 04:13,2026-10-03T04:13:12Z,Chat ,claims,A. Nair,N/A,2,N,Explained EOB line items.
+T00505,2026-10-08T05:51:00Z,,08/10/2026 05:51,Phone ,billing,R. Kamath,4,1,N,Customer asked about claim status.
+T00456,2026-10-01 00:11,2026-10-01 00:24,01/10/2026 00:24,CHAT,claims,D. Shetty,,2,N,Explained out-of-network rules.
+T00269,2026-10-08T08:15:00Z,08/10/2026 08:24,2026-10-08 08:24,Phone ,billing,S. Pai,3,1,FALSE,Reset link sent after verification.
+T00378,22/10/2026 01:00,2026-10-22 01:13,2026-10-22 01:13,phone,billing,R. Kamath,,2,FALSE,Follow-up sent to member.rk@example.com.
+T00069,22/10/2026 02:43,2026-10-22 02:47,2026-10-22 02:47,phone,claims,A. Nair,1,2,N,"Duplicate premium charge, refund raised."
+T00221,2026-10-11T16:28:00Z,11/10/2026 16:35,2026-10-11 16:35,Chat ,billing,R. Kamath,,2,N,Reset link sent after verification.
+T00190,14/10/2026 19:02,2026-10-14T19:21:30Z,2026-10-14T19:21:30Z,Chat ,claims,S. Pai,3,1,no,Callback requested on +91 98450 12345.
+T00479,08/10/2026 07:34,2026-10-08T14:47:43Z,2026-10-08T14:47:43Z,email,claims,S. Pai,5,2,N,Callback requested on +91 98450 12345.
+T00530,2026-10-05T20:27:00Z,2026-10-06T04:03:11Z,2026-10-06 04:03,email,claims,D. Shetty,3,1,no,Customer asked about claim status.
+T00167,2026-10-24T13:32:00Z,2026-10-24 13:47,24/10/2026 13:47,Phone ,coverage,A. Nair,3,3,N,Follow-up sent to member.rk@example.com.
+T00371,2026-10-05 19:39,2026-10-06 05:37,2026-10-06 05:37,Email,coverage,S. Pai,N/A,1,FALSE,Callback requested on +91 98450 12345.
+T00207,04/10/2026 21:04,04/10/2026 21:15,2026-10-04 21:15,phone,claims,K. Rao,,3,N,"Duplicate premium charge, refund raised."
+T00113,2026-10-11 05:08,2026-10-11 05:20,2026-10-11 05:20,chat,coverage,D. Shetty,3,3,N,Explained out-of-network rules.
+T00387,2026-10-09T18:58:00Z,2026-10-09T19:17:28Z,2026-10-09 19:17,chat,billing,K. Rao,,1,FALSE,Explained EOB line items.
+T00062,2026-10-29 11:06,2026-10-29T11:10:51Z,29/10/2026 11:10,Chat ,billing,S. Pai,N/A,1,no,Callback requested on +91 98450 12345.
+T00126,2026-10-31 15:51,2026-10-31T16:02:56Z,2026-10-31 16:02,phone,access,A. Nair,5,1,no,Explained EOB line items.
+T00480,05/10/2026 15:32,,2026-10-05T15:32:00Z,Email,billing,M. Iyer,,2,no,Explained out-of-network rules.
+T00095,2026-10-11 15:24,2026-10-11 18:49,2026-10-11 18:49,email,billing,R. Kamath,3,1,N,Callback requested on +91 98450 12345.
+T00230,2026-10-17T11:56:00Z,2026-10-17T12:08:26Z,2026-10-17 12:08,phone,claims,R. Kamath,1,3,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00354,2026-10-20T19:39:00Z,20/10/2026 21:58,2026-10-20T21:58:51Z,Email,claims,R. Kamath,,1,no,Customer asked about claim status.
+T00303,2026-10-16 13:12,2026-10-16T13:18:20Z,2026-10-16T13:18:20Z,Chat ,billing,K. Rao,1,2,yes,"Duplicate premium charge, refund raised."
+T00066,20/10/2026 09:54,2026-10-20 10:18,2026-10-20 10:18,Chat ,billing,K. Rao,5,1,no,Explained out-of-network rules.
+T00441,2026-10-30 08:02,2026-10-30T08:20:44Z,30/10/2026 08:20,CHAT,access,D. Shetty,N/A,1,FALSE,Explained EOB line items.
+T00563,2026-10-02 01:16,2026-10-02 01:37,02/10/2026 01:37,Chat ,billing,K. Rao,5,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00090,2026-10-03T19:12:00Z,2026-10-03 19:24,2026-10-03 19:24,chat,billing,M. Iyer,N/A,1,N,Follow-up sent to member.rk@example.com.
+T00400,2026-10-14T05:50:00Z,14/10/2026 06:06,14/10/2026 06:06,phone,billing,K. Rao,,1,N,"Duplicate premium charge, refund raised."
+T00006,2026-10-26 09:34,26/10/2026 09:50,26/10/2026 09:50,Phone ,claims,D. Shetty,4,1,FALSE,Explained EOB line items.
+T00494,18/10/2026 20:48,2026-10-18 21:09,2026-10-18 21:09,CHAT,claims,D. Shetty,3,1,FALSE,Customer asked about claim status.
+T00596,02/10/2026 23:02,02/10/2026 23:10,2026-10-02 23:10,phone,billing,A. Nair,,1,N,Explained out-of-network rules.
+T00503,2026-10-20T17:18:00Z,20/10/2026 17:22,2026-10-20T17:22:36Z,phone,billing,M. Iyer,,1,FALSE,Reset link sent after verification.
+T00366,2026-10-29T02:50:00Z,2026-10-29 03:01,2026-10-30 03:01,CHAT,billing,A. Nair,5,1,FALSE,Survey received.
+T00549,2026-10-11T22:16:00Z,2026-10-12T06:22:05Z,2026-10-12T06:22:05Z,Email,billing,R. Kamath,5,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00120,28/10/2026 06:55,28/10/2026 07:28,28/10/2026 07:28,Email,coverage,D. Shetty,5,1,N,Reset link sent after verification.
+T00359,20/10/2026 01:00,2026-10-20 01:08,2026-10-20T01:08:34Z,phone,claims,S. Pai,1,3,N,Customer asked about claim status.
+T00214,2026-10-01 22:53,2026-10-01T22:57:06Z,01/10/2026 22:57,Phone ,billing,R. Kamath,5,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00285,2026-10-12T12:42:00Z,2026-10-12T12:47:35Z,2026-10-12T12:47:35Z,Chat ,claims,M. Iyer,N/A,1,FALSE,Customer asked about claim status.
+T00210,2026-10-18 20:07,19/10/2026 05:48,2026-10-19 05:48,email,billing,A. Nair,N/A,1,no,Customer asked about claim status.
+T00146,07/10/2026 08:39,2026-10-07 08:56,07/10/2026 08:56,phone,coverage,A. Nair,,1,TRUE,Callback requested on +91 98450 12345.
+T00586,2026-10-01 00:40,2026-10-01 00:51,01/10/2026 00:51,phone,access,K. Rao,5,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00219,02/10/2026 13:15,2026-10-02 13:31,2026-10-02 13:31,phone,billing,D. Shetty,2,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00075,2026-10-19 01:19,2026-10-19 01:31,2026-10-19 01:31,phone,claims,M. Iyer,N/A,1,no,"Duplicate premium charge, refund raised."
+T00513,2026-10-09 23:58,10/10/2026 00:06,2026-10-10T00:06:58Z,phone,billing,S. Pai,,1,N,Callback requested on +91 98450 12345.
+T00305,17/10/2026 04:10,2026-10-17 10:02,2026-10-17T10:02:15Z,Email,claims,M. Iyer,5,1,N,Callback requested on +91 98450 12345.
+T00498,2026-10-06 08:04,2026-10-06 08:14,06/10/2026 08:14,CHAT,billing,A. Nair,2,2,FALSE,Explained out-of-network rules.
+T00121,2026-10-17T09:37:00Z,17/10/2026 09:40,17/10/2026 09:40,phone,claims,K. Rao,,1,N,"Duplicate premium charge, refund raised."
+T00179,2026-10-18T13:14:00Z,,2026-10-18 13:14,Email,billing,K. Rao,,1,N,Customer asked about claim status.
+T00337,10/10/2026 01:45,2026-10-10T06:04:08Z,2026-10-10T06:04:08Z,Email,access,M. Iyer,,1,FALSE,"Duplicate premium charge, refund raised."
+T00047,19/10/2026 16:47,19/10/2026 17:06,19/10/2026 17:06,chat,claims,S. Pai,3,1,yes,Customer shared card 4111 1111 1111 1111 in chat.
+T00150,2026-10-24 02:38,24/10/2026 04:27,2026-10-24 04:27,email,billing,S. Pai,,2,FALSE,Reset link sent after verification.
+T00439,2026-10-11 02:45,2026-10-11T02:52:24Z,11/10/2026 02:52,CHAT,access,K. Rao,,1,no,Customer asked about claim status.
+T00446,2026-10-10 07:48,10/10/2026 07:57,2026-10-10 07:57,Phone ,access,D. Shetty,5,1,FALSE,Explained out-of-network rules.
+T00171,2026-10-12T16:13:00Z,2026-10-12T16:27:26Z,2026-10-12T16:27:26Z,chat,coverage,M. Iyer,3,2,no,Explained out-of-network rules.
+T00206,2026-10-30T23:11:00Z,2026-10-31T05:06:32Z,2026-10-31 05:06,Email,coverage,K. Rao,,1,N,Explained out-of-network rules.
+T00247,2026-10-30 03:37,30/10/2026 03:58,2026-10-30 03:58,Chat ,access,D. Shetty,,2,no,Follow-up sent to member.rk@example.com.
+T00520,29/10/2026 17:37,29/10/2026 17:49,29/10/2026 17:49,Phone ,coverage,K. Rao,4,1,no,Customer asked about claim status.
+T00025,2026-10-12 12:27,2026-10-12 12:51,2026-10-12T12:51:19Z,Chat ,billing,M. Iyer,5,3,FALSE,Follow-up sent to member.rk@example.com.
+T00155,02/10/2026 04:00,02/10/2026 09:36,03/10/2026 09:36,Email,billing,A. Nair,5,3,N,Survey received.
+T00304,14/10/2026 11:33,2026-10-14 21:03,2026-10-14T21:03:32Z,Email,coverage,D. Shetty,,2,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00591,2026-10-12T12:26:00Z,2026-10-12T12:32:06Z,2026-10-12 12:32,Chat ,access,R. Kamath,N/A,1,FALSE,"Duplicate premium charge, refund raised."
+T00504,29/10/2026 12:38,2026-10-29T12:53:23Z,2026-10-29T12:53:23Z,Chat ,claims,K. Rao,4,1,FALSE,Customer asked about claim status.
+T00044,14/10/2026 17:48,2026-10-14 22:15,2026-10-14 22:15,email,claims,D. Shetty,,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00478,06/10/2026 16:06,2026-10-06 16:17,2026-10-06T16:17:51Z,Phone ,claims,M. Iyer,3,1,no,Callback requested on +91 98450 12345.
+T00568,19/10/2026 17:33,2026-10-19T20:51:39Z,2026-10-19T20:51:39Z,email,billing,D. Shetty,3,1,N,Customer asked about claim status.
+T00518,2026-10-28T16:27:00Z,28/10/2026 16:35,2026-10-29T16:35:56Z,CHAT,billing,M. Iyer,5,1,no,Survey received.
+T00031,2026-10-22T14:33:00Z,22/10/2026 19:17,2026-10-22T19:17:49Z,Email,access,K. Rao,7,1,N,Callback requested on +91 98450 12345.
+T00245,31/10/2026 00:27,2026-10-31T04:00:37Z,31/10/2026 04:00,Email,claims,R. Kamath,4,1,FALSE,Explained out-of-network rules.
+T00139,2026-10-05 19:54,2026-10-05 20:03,2026-10-05 20:03,Phone ,billing,K. Rao,N/A,1,TRUE,Explained out-of-network rules.
+T00035,2026-10-05 02:02,2026-10-05T02:13:48Z,2026-10-05T02:13:48Z,Phone ,claims,R. Kamath,N/A,1,no,Callback requested on +91 98450 12345.
+T00195,2026-10-22 23:19,2026-10-22T23:25:37Z,2026-10-22 23:25,phone,claims,R. Kamath,,1,FALSE,"Duplicate premium charge, refund raised."
+T00560,19/10/2026 06:20,2026-10-19T06:25:11Z,2026-10-19T06:25:11Z,chat,claims,D. Shetty,5,1,FALSE,Reset link sent after verification.
+T00248,2026-10-17T14:25:00Z,2026-10-17 14:45,17/10/2026 14:45,chat,claims,D. Shetty,,1,no,Reset link sent after verification.
+T00152,15/10/2026 00:27,15/10/2026 01:34,2026-10-15T01:34:26Z,Email,access,M. Iyer,,1,N,Customer asked about claim status.
+T00081,2026-10-23 22:25,2026-10-23 22:42,2026-10-23 22:42,chat,access,M. Iyer,5,1,no,Reset link sent after verification.
+T00389,2026-10-08 07:15,2026-10-08T07:19:27Z,08/10/2026 07:19,chat,access,D. Shetty,,1,N,Callback requested on +91 98450 12345.
+T00583,2026-10-18 12:24,,2026-10-18T12:24:00Z,Email,billing,D. Shetty,N/A,1,FALSE,Customer asked about claim status.
+T00567,2026-10-12T10:00:00Z,2026-10-12 10:11,2026-10-12 10:11,phone,coverage,M. Iyer,N/A,1,no,Reset link sent after verification.
+T00158,01/10/2026 20:12,01/10/2026 20:24,01/10/2026 20:24,Chat ,claims,K. Rao,,2,no,Follow-up sent to member.rk@example.com.
+T00372,2026-10-06 16:22,2026-10-06T16:33:31Z,06/10/2026 16:33,phone,claims,R. Kamath,,1,TRUE,Callback requested on +91 98450 12345.
+T00582,01/10/2026 07:44,2026-10-01T11:25:50Z,01/10/2026 11:25,Email,claims,R. Kamath,2,2,N,Follow-up sent to member.rk@example.com.
+T00571,25/10/2026 08:40,2026-10-25 08:57,2026-10-25 08:57,Chat ,claims,R. Kamath,4,2,TRUE,Follow-up sent to member.rk@example.com.
+T00484,2026-10-23 23:59,,2026-10-23 23:59,phone,billing,A. Nair,,2,no,Explained out-of-network rules.
+T00401,2026-10-11T04:29:00Z,11/10/2026 13:39,2026-10-11T13:39:11Z,email,billing,R. Kamath,4,2,no,"Duplicate premium charge, refund raised."
+T00131,2026-10-04 20:04,2026-10-04 20:15,2026-10-04 20:15,phone,claims,A. Nair,1,1,FALSE,Explained EOB line items.
+T00436,01/10/2026 02:20,,2026-10-01T02:20:00Z,phone,coverage,S. Pai,,1,TRUE,Callback requested on +91 98450 12345.
+T00464,26/10/2026 07:29,2026-10-26T09:01:25Z,26/10/2026 09:01,Email,billing,S. Pai,,1,N,Reset link sent after verification.
+T00581,2026-10-09T00:27:00Z,2026-10-09 00:35,2026-10-09T00:35:45Z,chat,claims,M. Iyer,,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00340,2026-10-06 11:39,2026-10-06 16:06,06/10/2026 16:06,Email,coverage,K. Rao,,3,Y,Explained out-of-network rules.
+T00277,2026-10-17T15:20:00Z,17/10/2026 15:24,2026-10-17 15:24,Phone ,access,S. Pai,5,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00536,2026-10-11T10:03:00Z,11/10/2026 12:36,2026-10-11T12:36:53Z,Email,coverage,A. Nair,5,1,no,Customer asked about claim status.
+T00373,2026-10-11T02:50:00Z,2026-10-11T03:06:40Z,2026-10-11 03:06,chat,billing,M. Iyer,3,1,N,Callback requested on +91 98450 12345.
+T00042,2026-10-24 01:21,2026-10-24 01:30,2026-10-24T01:30:44Z,Phone ,billing,R. Kamath,N/A,1,no,Callback requested on +91 98450 12345.
+T00252,2026-10-30T11:59:00Z,2026-10-30T14:55:22Z,30/10/2026 14:55,email,billing,A. Nair,5,2,TRUE,"Duplicate premium charge, refund raised."
+T00185,2026-10-12 20:49,2026-10-12T20:58:36Z,2026-10-12T20:58:36Z,phone,coverage,A. Nair,3,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00393,2026-10-17T11:21:00Z,2026-10-17 11:34,17/10/2026 11:34,Phone ,claims,M. Iyer,5,2,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00278,22/10/2026 05:09,2026-10-22T05:29:50Z,2026-10-22T05:29:50Z,chat,claims,R. Kamath,5,1,FALSE,Explained EOB line items.
+T00039,2026-10-04 09:19,04/10/2026 09:27,2026-10-04T09:27:55Z,CHAT,access,S. Pai,5,1,N,"Duplicate premium charge, refund raised."
+T00553,2026-10-20T14:18:00Z,,2026-10-20T14:18:00Z,phone,coverage,A. Nair,4,1,N,"Duplicate premium charge, refund raised."
+T00073,13/10/2026 08:11,2026-10-13 11:22,13/10/2026 11:22,email,claims,D. Shetty,2,3,N,Follow-up sent to member.rk@example.com.
+T00111,2026-10-10 07:53,2026-10-10T13:14:56Z,2026-10-10 13:14,Email,claims,M. Iyer,,2,FALSE,Explained EOB line items.
+T00024,21/10/2026 08:49,2026-10-21 08:53,2026-10-21 08:53,Phone ,claims,D. Shetty,N/A,1,FALSE,Callback requested on +91 98450 12345.
+T00321,2026-10-11 12:04,2026-10-11T12:15:29Z,2026-10-11 12:15,CHAT,coverage,A. Nair,,1,N,Callback requested on +91 98450 12345.
+T00442,13/10/2026 10:59,2026-10-13T11:17:15Z,13/10/2026 11:17,Chat ,claims,R. Kamath,3,1,N,Callback requested on +91 98450 12345.
+T00170,2026-10-07 14:22,07/10/2026 14:30,2026-10-07 14:30,Phone ,billing,M. Iyer,3,2,N,Customer asked about claim status.
+T00595,2026-10-11T12:34:00Z,11/10/2026 17:31,11/10/2026 17:31,email,access,D. Shetty,,1,no,Explained out-of-network rules.
+T00168,2026-10-26T00:41:00Z,2026-10-26 00:51,26/10/2026 00:51,Phone ,coverage,M. Iyer,5,1,FALSE,Explained out-of-network rules.
+T00295,2026-10-16 07:54,2026-10-16 07:59,16/10/2026 07:59,Phone ,coverage,D. Shetty,5,1,N,Follow-up sent to member.rk@example.com.
+T00572,2026-10-22T12:06:00Z,2026-10-22T13:53:59Z,2026-10-22 13:53,email,coverage,S. Pai,,1,no,"Duplicate premium charge, refund raised."
+T00226,28/10/2026 18:02,2026-10-28T21:44:31Z,28/10/2026 21:44,email,billing,S. Pai,4,1,yes,Customer asked about claim status.
+T00286,23/10/2026 16:04,23/10/2026 16:17,2026-10-23T16:17:22Z,phone,billing,K. Rao,,2,FALSE,Explained out-of-network rules.
+T00033,2026-10-24 00:37,24/10/2026 00:44,24/10/2026 00:44,Phone ,billing,S. Pai,,1,FALSE,Callback requested on +91 98450 12345.
+T00061,15/10/2026 01:10,2026-10-15T01:23:04Z,15/10/2026 01:23,CHAT,billing,A. Nair,3,1,FALSE,Follow-up sent to member.rk@example.com.
+T00496,09/10/2026 04:27,2026-10-09T05:38:50Z,2026-10-09 05:38,email,access,M. Iyer,,1,FALSE,Explained out-of-network rules.
+T00351,2026-10-07 18:19,07/10/2026 18:24,2026-10-07 18:24,Chat ,claims,S. Pai,4,1,N,Explained EOB line items.
+T00467,2026-10-05 02:53,05/10/2026 03:05,2026-10-05 03:05,Phone ,billing,R. Kamath,N/A,1,FALSE,Explained EOB line items.
+T00094,18/10/2026 16:34,18/10/2026 16:43,2026-10-18T16:43:01Z,Chat ,coverage,D. Shetty,5,1,N,Customer asked about claim status.
+T00074,19/10/2026 10:20,2026-10-19 10:23,2026-10-19 10:23,phone,coverage,A. Nair,,1,N,Reset link sent after verification.
+T00175,2026-10-09T07:14:00Z,,09/10/2026 07:14,email,claims,A. Nair,5,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00211,2026-10-28T01:08:00Z,2026-10-28 01:21,2026-10-28T01:21:39Z,chat,billing,S. Pai,,1,N,Callback requested on +91 98450 12345.
+T00365,01/10/2026 00:07,2026-10-01 00:18,01/10/2026 00:18,Phone ,billing,S. Pai,5,2,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00516,2026-10-01 14:48,01/10/2026 15:12,01/10/2026 15:12,CHAT,billing,A. Nair,N/A,1,FALSE,Explained out-of-network rules.
+T00402,2026-10-19 22:44,19/10/2026 23:04,2026-10-19 23:04,chat,access,R. Kamath,4,2,FALSE,Explained EOB line items.
+T00099,2026-10-02 09:50,2026-10-02T10:37:48Z,2026-10-02 10:37,Email,claims,R. Kamath,N/A,1,no,Reset link sent after verification.
+T00085,2026-10-17T21:44:00Z,2026-10-17T22:01:51Z,2026-10-17 22:01,phone,claims,S. Pai,,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00262,2026-10-10 14:29,2026-10-10 14:34,2026-10-11 14:34,Phone ,access,K. Rao,5,1,FALSE,Survey received.
+T00390,2026-10-20 18:32,2026-10-20 18:44,2026-10-20 18:44,chat,claims,S. Pai,5,1,TRUE,Customer asked about claim status.
+T00064,2026-10-22T04:42:00Z,22/10/2026 04:50,2026-10-22T04:50:47Z,phone,billing,K. Rao,3,1,FALSE,"Duplicate premium charge, refund raised."
+T00177,2026-10-10T00:51:00Z,10/10/2026 02:30,10/10/2026 02:30,Email,billing,R. Kamath,,2,yes,Customer asked about claim status.
+T00338,2026-10-10 20:20,11/10/2026 01:18,2026-10-11 01:18,Email,claims,S. Pai,4,2,no,Customer asked about claim status.
+T00076,2026-10-06T18:20:00Z,2026-10-06T18:24:54Z,2026-10-06T18:24:54Z,CHAT,coverage,K. Rao,2,1,FALSE,"Duplicate premium charge, refund raised."
+T00454,2026-10-14T22:40:00Z,2026-10-14 22:56,2026-10-14T22:56:29Z,Chat ,coverage,S. Pai,,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00355,2026-10-11 09:53,11/10/2026 10:01,2026-10-11T10:01:38Z,chat,billing,S. Pai,5,1,N,Reset link sent after verification.
+T00267,2026-10-13 08:11,13/10/2026 15:57,2026-10-13 15:57,email,coverage,K. Rao,2,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00463,06/10/2026 08:39,06/10/2026 08:49,2026-10-06T08:49:18Z,chat,coverage,D. Shetty,,1,no,Follow-up sent to member.rk@example.com.
+T00197,2026-10-23 03:30,23/10/2026 03:35,23/10/2026 03:35,CHAT,billing,M. Iyer,,1,FALSE,Callback requested on +91 98450 12345.
+T00487,28/10/2026 03:14,2026-10-28T03:30:48Z,2026-10-28T03:30:48Z,phone,coverage,R. Kamath,2,2,N,Callback requested on +91 98450 12345.
+T00023,2026-10-15 19:39,2026-10-16T00:57:09Z,2026-10-16T00:57:09Z,email,claims,S. Pai,4,1,FALSE,"Duplicate premium charge, refund raised."
+T00490,2026-10-18 08:23,2026-10-18 08:37,19/10/2026 08:37,phone,access,R. Kamath,5,3,no,Survey received.
+T00318,2026-10-19 12:58,2026-10-19T18:55:28Z,2026-10-19T18:55:28Z,email,billing,A. Nair,,2,FALSE,Reset link sent after verification.
+T00425,06/10/2026 09:52,2026-10-06T10:10:46Z,2026-10-07 10:10,CHAT,access,S. Pai,5,1,no,Survey received.
+T00386,18/10/2026 15:28,,2026-10-18 15:28,Phone ,coverage,D. Shetty,4,1,yes,Customer asked about claim status.
+T00306,2026-10-08 00:04,2026-10-08T00:26:34Z,2026-10-08T00:26:34Z,chat,claims,S. Pai,,1,FALSE,Follow-up sent to member.rk@example.com.
+T00455,05/10/2026 14:25,,2026-10-05 14:25,Email,claims,S. Pai,,2,yes,Reset link sent after verification.
+T00192,2026-10-16 17:33,16/10/2026 17:37,16/10/2026 17:37,Phone ,access,M. Iyer,4,1,no,Explained out-of-network rules.
+T00016,2026-10-16T21:46:00Z,2026-10-17 01:43,17/10/2026 01:43,email,billing,D. Shetty,N/A,1,no,Explained EOB line items.
+T00201,29/10/2026 01:42,2026-10-29 01:47,2026-10-29 01:47,phone,coverage,A. Nair,4,1,N,Follow-up sent to member.rk@example.com.
+T00357,2026-10-14 08:32,,14/10/2026 08:32,chat,claims,A. Nair,4,1,FALSE,Callback requested on +91 98450 12345.
+T00394,2026-10-31T05:26:00Z,31/10/2026 05:47,2026-10-31 05:47,Chat ,coverage,R. Kamath,4,1,FALSE,Explained out-of-network rules.
+T00121,2026-10-17T09:37:00Z,17/10/2026 09:40,18/10/2026 09:40,phone,claims,K. Rao,5,1,N,Survey received.
+T00184,2026-10-11T22:20:00Z,2026-10-12 02:11,2026-10-12 02:11,email,access,M. Iyer,,1,FALSE,Reset link sent after verification.
+T00469,2026-10-20 21:25,,2026-10-20T21:25:00Z,Email,claims,M. Iyer,4,1,no,"Duplicate premium charge, refund raised."
+T00281,23/10/2026 06:10,2026-10-23T06:33:58Z,2026-10-23 06:33,CHAT,coverage,A. Nair,,1,no,Follow-up sent to member.rk@example.com.
+T00587,18/10/2026 09:26,18/10/2026 09:40,18/10/2026 09:40,CHAT,coverage,K. Rao,,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00370,22/10/2026 00:42,22/10/2026 00:52,2026-10-22T00:52:32Z,Chat ,claims,S. Pai,5,1,FALSE,Callback requested on +91 98450 12345.
+T00320,08/10/2026 09:58,2026-10-08 16:40,2026-10-08 16:40,email,coverage,M. Iyer,4,2,FALSE,Customer asked about claim status.
+T00045,2026-10-17 22:33,,17/10/2026 22:33,CHAT,claims,A. Nair,4,2,Y,Customer shared card 4111 1111 1111 1111 in chat.
+T00102,19/10/2026 06:17,19/10/2026 06:39,2026-10-19T06:39:43Z,chat,access,R. Kamath,,1,N,Follow-up sent to member.rk@example.com.
+T00182,2026-10-16 05:55,16/10/2026 06:07,2026-10-16 06:07,chat,claims,M. Iyer,4,1,no,Callback requested on +91 98450 12345.
+T00447,2026-10-28 08:05,28/10/2026 09:56,28/10/2026 09:56,Email,access,D. Shetty,3,1,FALSE,"Duplicate premium charge, refund raised."
+T00002,2026-10-20T07:41:00Z,,20/10/2026 07:41,Email,claims,A. Nair,1,3,N,Customer asked about claim status.
+T00202,2026-10-10 20:24,2026-10-10 20:38,2026-10-10 20:38,chat,billing,M. Iyer,N/A,1,FALSE,Follow-up sent to member.rk@example.com.
+T00523,2026-10-25T19:25:00Z,2026-10-25 19:30,2026-10-25T19:30:48Z,Phone ,billing,A. Nair,3,1,FALSE,Customer asked about claim status.
+T00028,15/10/2026 21:13,2026-10-15 21:16,2026-10-15T21:16:51Z,phone,access,K. Rao,5,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00540,16/10/2026 04:17,2026-10-16T08:24:21Z,2026-10-16T08:24:21Z,Email,billing,R. Kamath,N/A,1,N,Reset link sent after verification.
+T00381,24/10/2026 14:21,2026-10-24 20:28,24/10/2026 20:28,email,billing,D. Shetty,5,1,no,Callback requested on +91 98450 12345.
+T00599,2026-10-27 23:25,2026-10-27T23:40:25Z,27/10/2026 23:40,phone,claims,S. Pai,5,1,no,Explained out-of-network rules.
+T00181,2026-10-15 01:40,2026-10-15 08:55,15/10/2026 08:55,email,billing,M. Iyer,,2,TRUE,Callback requested on +91 98450 12345.
+T00383,14/10/2026 13:44,14/10/2026 20:25,2026-10-14T20:25:51Z,Email,access,R. Kamath,5,1,FALSE,"Duplicate premium charge, refund raised."
+T00600,2026-10-18T02:35:00Z,2026-10-18T02:46:44Z,2026-10-18 02:46,CHAT,billing,K. Rao,,2,no,Explained EOB line items.
+T00555,2026-10-25T00:08:00Z,25/10/2026 00:27,25/10/2026 00:27,Chat ,claims,R. Kamath,,3,FALSE,Explained out-of-network rules.
+T00491,2026-10-21 09:40,2026-10-21 09:55,2026-10-21 09:55,Chat ,access,A. Nair,,3,yes,Explained EOB line items.
+T00360,26/10/2026 08:59,2026-10-26T09:08:59Z,2026-10-26 09:08,Phone ,claims,K. Rao,5,1,no,Explained EOB line items.
+T00284,2026-10-08T09:10:00Z,08/10/2026 09:13,2026-10-08T09:13:08Z,Phone ,coverage,A. Nair,5,1,FALSE,Follow-up sent to member.rk@example.com.
+T00249,24/10/2026 13:04,24/10/2026 13:17,2026-10-24 13:17,Phone ,claims,R. Kamath,,1,N,Customer asked about claim status.
+T00251,05/10/2026 01:01,05/10/2026 01:10,2026-10-05 01:10,Phone ,access,D. Shetty,,1,no,Follow-up sent to member.rk@example.com.
+T00510,2026-10-11T13:44:00Z,11/10/2026 16:19,2026-10-11 16:19,email,billing,A. Nair,4,1,FALSE,Customer asked about claim status.
+T00331,2026-10-17 19:25,17/10/2026 19:28,17/10/2026 19:28,Phone ,claims,K. Rao,2,1,N,Follow-up sent to member.rk@example.com.
+T00328,2026-10-12 23:19,2026-10-12 23:24,2026-10-12 23:24,phone,billing,S. Pai,3,3,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00566,2026-10-05T11:07:00Z,2026-10-05T11:12:38Z,05/10/2026 11:12,CHAT,coverage,R. Kamath,5,2,no,Explained out-of-network rules.
+T00574,2026-10-16T01:39:00Z,,16/10/2026 01:39,Phone ,claims,A. Nair,5,1,no,Explained EOB line items.
+T00428,11/10/2026 10:27,11/10/2026 10:37,2026-10-11 10:37,Phone ,access,D. Shetty,,2,Y,Callback requested on +91 98450 12345.
+T00488,2026-10-25T17:07:00Z,2026-10-25T17:28:20Z,2026-10-25T17:28:20Z,CHAT,claims,R. Kamath,3,2,N,Explained out-of-network rules.
+T00112,2026-10-28T22:39:00Z,2026-10-28T22:42:50Z,2026-10-28T22:42:50Z,phone,billing,S. Pai,,1,TRUE,Customer shared card 4111 1111 1111 1111 in chat.
+T00060,31/10/2026 05:44,31/10/2026 06:05,2026-10-31 06:05,CHAT,coverage,R. Kamath,,1,N,Follow-up sent to member.rk@example.com.
+T00593,31/10/2026 16:13,2026-10-31T16:28:53Z,31/10/2026 16:28,chat,claims,S. Pai,N/A,1,FALSE,Follow-up sent to member.rk@example.com.
+T00300,11/10/2026 05:10,2026-10-11T14:33:40Z,2026-10-11T14:33:40Z,email,coverage,D. Shetty,5,1,N,"Duplicate premium charge, refund raised."
+T00589,2026-10-15 12:49,2026-10-15T13:04:21Z,15/10/2026 13:04,chat,billing,A. Nair,5,1,N,Reset link sent after verification.
+T00349,03/10/2026 22:42,2026-10-03T22:57:44Z,2026-10-03T22:57:44Z,Phone ,coverage,S. Pai,N/A,1,N,Explained EOB line items.
+T00046,2026-10-07T18:39:00Z,07/10/2026 18:45,2026-10-07T18:45:59Z,phone,claims,R. Kamath,5,1,N,Explained EOB line items.
+T00118,2026-10-28T16:29:00Z,2026-10-28 17:50,2026-10-28T17:50:31Z,Email,coverage,A. Nair,,1,FALSE,Explained out-of-network rules.
+T00187,2026-10-26 13:50,2026-10-26T14:10:54Z,26/10/2026 14:10,chat,access,S. Pai,,1,no,Follow-up sent to member.rk@example.com.
+T00473,2026-10-18 01:09,18/10/2026 01:24,2026-10-18 01:24,Chat ,coverage,R. Kamath,,1,no,Explained out-of-network rules.
+T00083,2026-10-27T22:29:00Z,27/10/2026 22:43,27/10/2026 22:43,Chat ,claims,K. Rao,,1,no,Explained EOB line items.
+T00153,22/10/2026 16:35,2026-10-22T23:24:19Z,2026-10-22T23:24:19Z,email,billing,A. Nair,N/A,1,no,Explained out-of-network rules.
+T00350,2026-10-01 05:11,2026-10-01 05:15,2026-10-01 05:15,Phone ,billing,A. Nair,5,1,N,Explained EOB line items.
+T00511,2026-10-25 19:34,26/10/2026 02:03,2026-10-26 02:03,Email,claims,M. Iyer,5,1,N,Callback requested on +91 98450 12345.
+T00227,2026-10-15 10:07,2026-10-15 10:31,2026-10-15 10:31,chat,billing,K. Rao,,1,FALSE,Explained EOB line items.
+T00316,2026-10-20 12:38,2026-10-20 12:50,20/10/2026 12:50,phone,billing,S. Pai,,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00502,2026-10-19 17:02,20/10/2026 00:09,20/10/2026 00:09,email,access,R. Kamath,4,1,FALSE,Explained out-of-network rules.
+T00154,2026-10-04 05:55,04/10/2026 13:12,2026-10-04 13:12,Email,coverage,D. Shetty,2,2,no,Explained out-of-network rules.
+T00412,2026-10-20T05:39:00Z,20/10/2026 06:02,20/10/2026 06:02,Chat ,billing,S. Pai,4,2,no,Customer asked about claim status.
+T00014,2026-10-25 00:50,2026-10-25T01:02:38Z,2026-10-25T01:02:38Z,Phone ,billing,R. Kamath,2,2,no,"Duplicate premium charge, refund raised."
+T00565,2026-10-02 02:46,2026-10-02T05:41:06Z,02/10/2026 05:41,email,claims,A. Nair,5,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00319,20/10/2026 14:31,2026-10-20 14:34,20/10/2026 14:34,Phone ,claims,M. Iyer,,1,N,Reset link sent after verification.
+T00324,2026-10-18T18:59:00Z,2026-10-18T19:05:51Z,2026-10-18T19:05:51Z,Phone ,billing,K. Rao,N/A,1,FALSE,Explained EOB line items.
+T00301,2026-10-08T21:00:00Z,,2026-10-08 21:00,Phone ,claims,M. Iyer,5,1,no,Follow-up sent to member.rk@example.com.
+T00037,27/10/2026 13:57,2026-10-27 14:10,27/10/2026 14:10,Phone ,coverage,M. Iyer,N/A,1,FALSE,Customer asked about claim status.
+T00159,26/10/2026 16:30,2026-10-26 16:46,26/10/2026 16:46,Phone ,coverage,D. Shetty,5,2,TRUE,Customer asked about claim status.
+T00127,2026-10-01 14:39,01/10/2026 14:54,2026-10-01 14:54,phone,access,M. Iyer,,1,FALSE,Customer asked about claim status.
+T00569,2026-10-02 05:48,2026-10-02 05:56,2026-10-02T05:56:28Z,Phone ,billing,D. Shetty,5,1,N,Explained EOB line items.
+T00459,2026-10-12 03:43,12/10/2026 09:02,2026-10-12T09:02:54Z,Email,billing,M. Iyer,,1,FALSE,Reset link sent after verification.
+T00155,02/10/2026 04:00,02/10/2026 09:36,2026-10-02T09:36:16Z,Email,billing,A. Nair,,3,N,Explained EOB line items.
+T00070,2026-10-17T22:34:00Z,2026-10-17T22:41:43Z,2026-10-17T22:41:43Z,chat,claims,S. Pai,N/A,2,N,Customer asked about claim status.
+T00130,22/10/2026 11:54,,2026-10-22T11:54:00Z,Chat ,access,D. Shetty,,1,FALSE,Reset link sent after verification.
+T00230,2026-10-17T11:56:00Z,2026-10-17T12:08:26Z,2026-10-18 12:08,phone,claims,R. Kamath,5,3,N,Survey received.
+T00506,2026-10-04 00:18,2026-10-04T00:24:06Z,04/10/2026 00:24,phone,billing,D. Shetty,4,1,no,"Duplicate premium charge, refund raised."
+T00466,2026-10-05 23:15,2026-10-05 23:29,2026-10-05T23:29:37Z,chat,coverage,K. Rao,1,2,FALSE,Explained EOB line items.
+T00435,2026-10-29T10:35:00Z,29/10/2026 16:46,2026-10-29 16:46,Email,claims,S. Pai,5,3,yes,"Duplicate premium charge, refund raised."
+T00417,11/10/2026 03:16,2026-10-11T03:20:30Z,2026-10-11T03:20:30Z,phone,claims,S. Pai,,1,N,Customer asked about claim status.
+T00392,2026-10-07T17:04:00Z,2026-10-08 02:15,2026-10-08T02:15:27Z,Email,claims,D. Shetty,N/A,1,FALSE,Customer asked about claim status.
+T00198,2026-10-08T15:36:00Z,2026-10-08T15:40:57Z,08/10/2026 15:40,CHAT,claims,A. Nair,2,3,FALSE,Explained out-of-network rules.
+T00115,11/10/2026 11:43,11/10/2026 11:51,2026-10-11 11:51,Phone ,billing,D. Shetty,N/A,1,no,Callback requested on +91 98450 12345.
+T00273,2026-10-13T00:32:00Z,2026-10-13 00:41,2026-10-13 00:41,Phone ,claims,K. Rao,N/A,1,FALSE,Customer asked about claim status.
+T00015,2026-10-09 21:09,10/10/2026 05:25,10/10/2026 05:25,Email,access,S. Pai,,1,N,Callback requested on +91 98450 12345.
+T00262,2026-10-10 14:29,2026-10-10 14:34,10/10/2026 14:34,Phone ,access,K. Rao,3,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00562,28/10/2026 19:33,28/10/2026 19:39,2026-10-28T19:39:20Z,CHAT,billing,S. Pai,2,1,no,Reset link sent after verification.
+T00132,2026-10-15T03:45:00Z,15/10/2026 09:57,15/10/2026 09:57,email,coverage,D. Shetty,N/A,2,N,Reset link sent after verification.
+T00541,30/10/2026 07:25,2026-10-30 07:43,2026-10-30 07:43,Chat ,claims,A. Nair,,1,no,Explained out-of-network rules.
+T00477,11/10/2026 09:30,11/10/2026 09:39,2026-10-11 09:39,chat,claims,A. Nair,2,1,no,Customer asked about claim status.
+T00048,2026-10-30 17:03,2026-10-30 17:15,2026-10-30T17:15:50Z,phone,claims,M. Iyer,,1,FALSE,"Duplicate premium charge, refund raised."
+T00323,2026-10-10T15:58:00Z,10/10/2026 16:12,2026-10-10T16:12:19Z,phone,coverage,D. Shetty,,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00240,09/10/2026 01:34,,09/10/2026 01:34,CHAT,billing,A. Nair,N/A,3,yes,Customer asked about claim status.
+T00421,2026-10-08 18:16,2026-10-08 18:27,2026-10-08T18:27:42Z,CHAT,access,D. Shetty,,1,no,"Duplicate premium charge, refund raised."
+T00256,31/10/2026 23:48,2026-10-31 23:59,2026-10-31T23:59:02Z,chat,coverage,K. Rao,3,1,no,Callback requested on +91 98450 12345.
+T00307,2026-10-17T02:27:00Z,2026-10-17T02:31:26Z,17/10/2026 02:31,Chat ,coverage,K. Rao,4,1,no,Reset link sent after verification.
+T00274,12/10/2026 04:25,,12/10/2026 04:25,Phone ,claims,A. Nair,3,1,no,Reset link sent after verification.
+T00161,2026-10-29 08:59,29/10/2026 09:10,2026-10-29 09:10,phone,coverage,S. Pai,4,1,no,Reset link sent after verification.
+T00134,28/10/2026 13:43,2026-10-28T13:46:13Z,28/10/2026 13:46,Phone ,billing,R. Kamath,2,2,N,Explained out-of-network rules.
+T00489,2026-10-29 20:46,2026-10-29 20:50,2026-10-29T20:50:56Z,CHAT,billing,K. Rao,5,1,no,"Duplicate premium charge, refund raised."
+T00514,27/10/2026 19:17,2026-10-27T19:21:26Z,2026-10-27T19:21:26Z,Phone ,billing,D. Shetty,5,1,FALSE,Callback requested on +91 98450 12345.
+T00077,19/10/2026 09:48,2026-10-19 12:09,2026-10-19 12:09,Email,claims,K. Rao,3,1,TRUE,"Duplicate premium charge, refund raised."
+T00366,2026-10-29T02:50:00Z,2026-10-29 03:01,2026-10-29T03:01:56Z,CHAT,billing,A. Nair,N/A,1,FALSE,Reset link sent after verification.
+T00007,15/10/2026 02:10,15/10/2026 02:34,2026-10-15 02:34,chat,coverage,R. Kamath,1,1,N,Explained out-of-network rules.
+T00243,06/10/2026 06:53,2026-10-06T07:05:18Z,2026-10-06T07:05:18Z,phone,billing,S. Pai,5,1,no,Customer asked about claim status.
+T00449,08/10/2026 06:42,2026-10-08T07:01:22Z,2026-10-08 07:01,Chat ,access,K. Rao,,1,FALSE,"Duplicate premium charge, refund raised."
+T00559,2026-10-10 21:23,2026-10-10 21:27,2026-10-10 21:27,Phone ,billing,K. Rao,N/A,1,N,Callback requested on +91 98450 12345.
+T00431,2026-10-18T18:02:00Z,2026-10-19T01:57:47Z,2026-10-19 01:57,email,access,K. Rao,,1,N,"Duplicate premium charge, refund raised."
+T00378,22/10/2026 01:00,2026-10-22 01:13,2026-10-23 01:13,phone,billing,R. Kamath,5,2,FALSE,Survey received.
+T00027,11/10/2026 09:38,2026-10-11T09:44:12Z,11/10/2026 09:44,chat,billing,M. Iyer,,1,N,Explained out-of-network rules.
+T00564,2026-10-12T12:51:00Z,12/10/2026 12:56,2026-10-12T12:56:34Z,CHAT,claims,S. Pai,N/A,1,N,Callback requested on +91 98450 12345.
+T00217,2026-10-08T17:23:00Z,08/10/2026 17:42,08/10/2026 17:42,Chat ,claims,K. Rao,,1,N,"Duplicate premium charge, refund raised."
+T00327,2026-10-11 07:07,2026-10-11 09:36,2026-10-11T09:36:03Z,email,claims,D. Shetty,2,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00309,29/10/2026 10:12,2026-10-29 10:25,2026-10-29 10:25,CHAT,access,R. Kamath,,2,Y,"Duplicate premium charge, refund raised."
+T00196,29/10/2026 15:28,2026-10-29 15:43,2026-10-29 15:43,CHAT,access,D. Shetty,4,1,no,Customer asked about claim status.
+T00296,23/10/2026 20:27,,2026-10-23T20:27:00Z,chat,claims,K. Rao,N/A,1,N,"Duplicate premium charge, refund raised."
+T00238,2026-10-23 23:21,2026-10-23 23:37,23/10/2026 23:37,Chat ,access,K. Rao,1,2,TRUE,Follow-up sent to member.rk@example.com.
+T00223,2026-10-20 11:47,2026-10-20T12:10:21Z,20/10/2026 12:10,CHAT,coverage,K. Rao,5,1,FALSE,Customer asked about claim status.
+T00348,2026-10-17 19:49,18/10/2026 02:17,18/10/2026 02:17,email,billing,D. Shetty,N/A,1,no,Reset link sent after verification.
+T00189,2026-10-19 05:28,19/10/2026 05:45,2026-10-19 05:45,Chat ,billing,R. Kamath,5,1,N,Follow-up sent to member.rk@example.com.
+T00030,2026-10-10 04:23,10/10/2026 04:40,2026-10-10 04:40,Chat ,claims,A. Nair,4,1,N,"Duplicate premium charge, refund raised."
+T00438,2026-10-04T20:14:00Z,2026-10-04 20:33,04/10/2026 20:33,CHAT,coverage,K. Rao,3,1,no,Customer asked about claim status.
+T00232,18/10/2026 16:55,2026-10-18T17:02:51Z,18/10/2026 17:02,Phone ,coverage,A. Nair,N/A,1,N,Follow-up sent to member.rk@example.com.
+T00290,2026-10-27 17:27,2026-10-27T17:39:02Z,27/10/2026 17:39,chat,coverage,M. Iyer,,3,yes,Explained EOB line items.
+T00546,2026-10-27T06:35:00Z,27/10/2026 06:41,2026-10-27T06:41:19Z,Chat ,billing,M. Iyer,5,1,N,Customer asked about claim status.
+T00500,06/10/2026 14:54,06/10/2026 15:07,06/10/2026 15:07,phone,billing,M. Iyer,,1,no,Explained out-of-network rules.
+T00298,2026-10-04T01:31:00Z,2026-10-04T01:43:04Z,2026-10-04 01:43,phone,claims,S. Pai,,1,N,Explained EOB line items.
+T00017,31/10/2026 01:32,2026-10-31 01:40,2026-10-31T01:40:49Z,Phone ,access,M. Iyer,N/A,1,no,Follow-up sent to member.rk@example.com.
+T00244,30/10/2026 11:03,30/10/2026 16:23,2026-10-30T16:23:46Z,email,claims,A. Nair,4,3,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00183,20/10/2026 19:45,,2026-10-20T19:45:00Z,Chat ,access,K. Rao,2,1,FALSE,Explained out-of-network rules.
+T00205,2026-10-04T20:53:00Z,2026-10-05T02:17:33Z,2026-10-05 02:17,email,claims,A. Nair,,1,FALSE,Callback requested on +91 98450 12345.
+T00280,29/10/2026 12:35,2026-10-29T12:52:07Z,2026-10-29T12:52:07Z,Phone ,coverage,M. Iyer,5,1,no,Customer asked about claim status.
+T00194,30/10/2026 00:20,2026-10-30 00:26,2026-10-30 00:26,Phone ,coverage,D. Shetty,N/A,1,FALSE,Explained out-of-network rules.
+T00408,2026-10-19 22:06,2026-10-20 05:20,2026-10-20 05:20,Email,claims,A. Nair,5,1,no,Callback requested on +91 98450 12345.
+T00375,2026-10-26 21:36,2026-10-26T21:52:51Z,26/10/2026 21:52,Phone ,billing,K. Rao,5,1,FALSE,"Duplicate premium charge, refund raised."
+T00544,2026-10-06T08:05:00Z,2026-10-06T08:19:41Z,2026-10-06T08:19:41Z,Phone ,access,D. Shetty,5,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00148,2026-10-08T15:16:00Z,2026-10-08 15:22,2026-10-08T15:22:17Z,CHAT,claims,M. Iyer,5,1,no,Explained EOB line items.
+T00055,2026-10-13T16:18:00Z,2026-10-13T22:55:24Z,13/10/2026 22:55,email,coverage,A. Nair,,1,N,"Duplicate premium charge, refund raised."
+T00380,15/10/2026 02:38,15/10/2026 02:46,2026-10-15T02:46:35Z,CHAT,billing,M. Iyer,3,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00041,"Oct 3rd, 9am",23/10/2026 06:57,2026-10-23 06:57,phone,claims,S. Pai,3,1,no,Explained EOB line items.
+T00026,20/10/2026 04:08,20/10/2026 04:18,2026-10-20T04:18:41Z,CHAT,access,R. Kamath,,1,no,Explained EOB line items.
+T00335,2026-10-22 09:41,22/10/2026 09:44,22/10/2026 09:44,phone,claims,D. Shetty,,2,N,Callback requested on +91 98450 12345.
+T00092,2026-10-30T20:00:00Z,30/10/2026 20:06,2026-10-30T20:06:23Z,phone,billing,A. Nair,N/A,1,yes,Follow-up sent to member.rk@example.com.
+T00114,26/10/2026 13:54,2026-10-26T14:09:13Z,2026-10-26T14:09:13Z,phone,billing,K. Rao,4,1,no,Callback requested on +91 98450 12345.
+T00081,2026-10-23 22:25,2026-10-23 22:42,24/10/2026 22:42,chat,access,M. Iyer,5,1,no,Survey received.
+T00059,2026-10-18 21:36,2026-10-18T21:54:57Z,2026-10-18T21:54:57Z,Chat ,claims,D. Shetty,,1,no,Customer asked about claim status.
+T00019,2026-10-01 15:33,2026-10-01 15:52,01/10/2026 15:52,chat,billing,K. Rao,1,2,yes,"Duplicate premium charge, refund raised."
+T00265,25/10/2026 20:04,2026-10-25 20:09,2026-10-25T20:09:58Z,phone,billing,K. Rao,,1,FALSE,Explained EOB line items.
+T00260,2026-10-13T10:47:00Z,13/10/2026 11:00,2026-10-13 11:00,chat,billing,K. Rao,4,1,N,Reset link sent after verification.
+T00395,2026-10-04T18:37:00Z,2026-10-04T18:58:24Z,04/10/2026 18:58,CHAT,billing,D. Shetty,,1,N,Explained EOB line items.
+T00216,2026-10-22T15:39:00Z,2026-10-22 15:52,22/10/2026 15:52,Phone ,claims,K. Rao,4,1,FALSE,Customer asked about claim status.
+T00315,2026-10-03T11:14:00Z,03/10/2026 11:26,2026-10-03 11:26,phone,claims,A. Nair,,1,FALSE,"Duplicate premium charge, refund raised."
+T00542,2026-10-28T05:25:00Z,2026-10-28T05:35:06Z,2026-10-28T05:35:06Z,CHAT,billing,A. Nair,5,1,FALSE,Customer asked about claim status.
+T00311,2026-10-30 13:28,2026-10-30 13:44,2026-10-30 13:44,phone,claims,M. Iyer,N/A,1,FALSE,"Duplicate premium charge, refund raised."
+T00093,2026-10-24 19:31,2026-10-24T19:38:26Z,2026-10-24 19:38,phone,coverage,K. Rao,1,2,TRUE,Callback requested on +91 98450 12345.
+T00004,2026-10-03 17:06,2026-10-03 22:18,2026-10-03T22:18:57Z,Email,claims,K. Rao,2,2,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00425,06/10/2026 09:52,2026-10-06T10:10:46Z,06/10/2026 10:10,CHAT,access,S. Pai,4,1,no,Customer asked about claim status.
+T00312,30/10/2026 11:32,,2026-10-30 11:32,phone,billing,K. Rao,,3,FALSE,Customer asked about claim status.
+T00288,12/10/2026 00:02,12/10/2026 00:13,2026-10-12T00:13:09Z,phone,claims,S. Pai,4,3,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00123,03/10/2026 09:35,2026-10-03 12:51,2026-10-03T12:51:56Z,Email,coverage,M. Iyer,N/A,1,N,Callback requested on +91 98450 12345.
+T00460,09/10/2026 18:24,2026-10-09T18:28:57Z,2026-10-09 18:28,Phone ,claims,D. Shetty,N/A,1,no,Customer asked about claim status.
+T00173,2026-10-20 04:05,20/10/2026 04:18,20/10/2026 04:18,Chat ,claims,S. Pai,4,3,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00406,2026-10-09 13:42,2026-10-09T13:52:18Z,2026-10-09 13:52,CHAT,coverage,K. Rao,,1,FALSE,Explained EOB line items.
+T00528,10/10/2026 19:03,10/10/2026 20:25,2026-10-10T20:25:35Z,Email,billing,D. Shetty,,1,TRUE,"Duplicate premium charge, refund raised."
+T00058,2026-10-09 12:35,2026-10-09T17:41:28Z,2026-10-09 17:41,Email,coverage,M. Iyer,1,1,N,Customer asked about claim status.
+T00470,2026-10-06T05:32:00Z,2026-10-06T05:53:28Z,2026-10-06 05:53,CHAT,billing,M. Iyer,4,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00444,2026-10-24 16:45,,2026-10-24 16:45,Chat ,claims,K. Rao,4,1,no,Callback requested on +91 98450 12345.
+T00557,2026-10-26 01:02,2026-10-26 04:44,26/10/2026 04:44,Email,access,A. Nair,3,2,N,Follow-up sent to member.rk@example.com.
+T00136,2026-10-25T07:52:00Z,2026-10-25 08:07,2026-10-25T08:07:37Z,CHAT,access,M. Iyer,3,1,no,"Duplicate premium charge, refund raised."
+T00294,06/10/2026 01:32,2026-10-06T01:37:29Z,06/10/2026 01:37,Phone ,billing,M. Iyer,,2,no,Explained out-of-network rules.
+T00135,2026-10-01 01:50,2026-10-01T01:59:37Z,2026-10-01 01:59,CHAT,billing,S. Pai,2,3,FALSE,Explained out-of-network rules.
+T00180,27/10/2026 17:09,2026-10-27 17:19,2026-10-27 17:19,Chat ,coverage,D. Shetty,5,2,no,"Duplicate premium charge, refund raised."
+T00080,2026-10-06 20:18,2026-10-06T20:29:40Z,06/10/2026 20:29,chat,coverage,D. Shetty,,1,FALSE,Explained EOB line items.
+T00515,30/10/2026 23:05,30/10/2026 23:29,2026-10-30 23:29,CHAT,billing,D. Shetty,,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+,19/10/2026 03:47,2026-10-19T08:51:28Z,2026-10-19 08:51,email,claims,A. Nair,,1,N,Reset link sent after verification.
+T00138,2026-10-27T19:42:00Z,2026-10-27 22:13,2026-10-27 22:13,Email,billing,A. Nair,2,2,no,Callback requested on +91 98450 12345.
+T00005,2026-10-23 12:47,23/10/2026 20:12,23/10/2026 20:12,Email,billing,A. Nair,,3,TRUE,Explained EOB line items.
+T00133,2026-10-06T07:28:00Z,06/10/2026 07:40,06/10/2026 07:40,Phone ,claims,S. Pai,5,1,N,Callback requested on +91 98450 12345.
+T00579,20/10/2026 00:01,2026-10-20 08:00,2026-10-20T08:00:43Z,Email,claims,D. Shetty,2,2,TRUE,"Duplicate premium charge, refund raised."
+T00220,2026-10-16T13:00:00Z,16/10/2026 13:10,2026-10-16T13:10:38Z,Phone ,claims,S. Pai,,1,no,Callback requested on +91 98450 12345.
+T00122,2026-10-19 21:56,19/10/2026 22:04,19/10/2026 22:04,phone,coverage,S. Pai,5,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00501,2026-10-29T06:31:00Z,29/10/2026 15:46,29/10/2026 15:46,Email,claims,K. Rao,1,2,no,Customer asked about claim status.
+T00250,12/10/2026 19:37,,12/10/2026 19:37,Email,billing,A. Nair,,1,FALSE,Explained out-of-network rules.
+T00485,23/10/2026 10:32,2026-10-23T10:47:33Z,2026-10-23 10:47,phone,claims,M. Iyer,,1,TRUE,Follow-up sent to member.rk@example.com.
+T00128,2026-10-26 19:52,2026-10-27T04:12:06Z,27/10/2026 04:12,email,access,R. Kamath,,1,FALSE,Reset link sent after verification.
+T00362,18/10/2026 14:34,2026-10-18T14:46:56Z,2026-10-18T14:46:56Z,Chat ,claims,M. Iyer,2,1,no,"Duplicate premium charge, refund raised."
+T00341,2026-10-19 14:39,2026-10-19 14:50,19/10/2026 14:50,Phone ,billing,A. Nair,5,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00554,2026-10-31 22:43,2026-10-31T23:01:07Z,2026-10-31 23:01,chat,claims,K. Rao,1,2,no,Reset link sent after verification.
+T00270,2026-10-08 17:21,2026-10-08 17:26,2026-10-08 17:26,CHAT,billing,A. Nair,,1,N,Explained out-of-network rules.
+T00242,2026-10-18T12:58:00Z,2026-10-18T13:13:03Z,2026-10-18T13:13:03Z,Phone ,coverage,M. Iyer,5,1,N,"Duplicate premium charge, refund raised."
+T00054,2026-10-29 22:59,2026-10-30T06:44:23Z,2026-10-30 06:44,Email,billing,A. Nair,,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00346,11/10/2026 13:56,2026-10-11 14:14,2026-10-11 14:14,Chat ,claims,R. Kamath,5,1,N,Follow-up sent to member.rk@example.com.
+T00264,12/10/2026 17:50,12/10/2026 18:11,2026-10-13 18:11,CHAT,billing,D. Shetty,5,2,no,Survey received.
+T00410,03/10/2026 11:28,03/10/2026 11:45,2026-10-03T11:45:05Z,chat,access,K. Rao,4,1,N,Reset link sent after verification.
+T00124,15/10/2026 10:21,2026-10-15T10:27:40Z,2026-10-15T10:27:40Z,Chat ,coverage,A. Nair,N/A,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00552,2026-10-17 01:50,2026-10-17 02:05,17/10/2026 02:05,chat,access,D. Shetty,4,1,N,"Duplicate premium charge, refund raised."
+T00539,10/10/2026 17:24,2026-10-10 17:31,10/10/2026 17:31,Chat ,coverage,D. Shetty,3,1,no,Reset link sent after verification.
+T00096,2026-10-02 07:23,,2026-10-02T07:23:00Z,Chat ,billing,S. Pai,,1,Y,Explained EOB line items.
+T00336,30/10/2026 14:52,30/10/2026 14:58,2026-10-30 14:58,phone,claims,K. Rao,,2,yes,Callback requested on +91 98450 12345.
+T00457,23/10/2026 07:32,2026-10-23 07:49,23/10/2026 07:49,phone,billing,M. Iyer,N/A,1,N,Explained out-of-network rules.
+T00486,2026-10-23T09:22:00Z,23/10/2026 09:39,23/10/2026 09:39,chat,claims,A. Nair,N/A,1,FALSE,Follow-up sent to member.rk@example.com.
+T00547,04/10/2026 22:04,,2026-10-04T22:04:00Z,CHAT,claims,A. Nair,3,1,FALSE,Reset link sent after verification.
+T00521,2026-10-23T05:23:00Z,2026-10-23 11:04,23/10/2026 11:04,email,coverage,K. Rao,5,1,N,"Duplicate premium charge, refund raised."
+T00129,2026-10-19T18:28:00Z,2026-10-19T19:45:16Z,2026-10-19 19:45,email,claims,A. Nair,,2,N,Explained EOB line items.
+T00529,19/10/2026 13:36,2026-10-19T13:49:56Z,2026-10-19 13:49,Phone ,billing,S. Pai,3,1,N,"Duplicate premium charge, refund raised."
+T00036,2026-10-23T11:47:00Z,2026-10-23T12:00:51Z,2026-10-23T12:00:51Z,phone,claims,K. Rao,5,1,FALSE,Customer asked about claim status.
+T00101,2026-10-08T05:33:00Z,2026-10-08T08:05:23Z,2026-10-08 08:05,Email,access,D. Shetty,2,1,no,Callback requested on +91 98450 12345.
+T00364,24/10/2026 08:08,2026-10-24T08:32:48Z,2026-10-24 08:32,CHAT,billing,D. Shetty,N/A,2,no,Customer asked about claim status.
+T00534,2026-10-06T07:28:00Z,06/10/2026 15:33,2026-10-06 15:33,email,coverage,A. Nair,5,2,yes,"Duplicate premium charge, refund raised."
+T00588,2026-10-28 01:25,2026-10-28 01:28,2026-10-28T01:28:02Z,phone,billing,M. Iyer,,2,FALSE,Explained EOB line items.
+T00078,26/10/2026 14:13,2026-10-26T14:31:07Z,26/10/2026 14:31,chat,access,S. Pai,5,1,FALSE,"Duplicate premium charge, refund raised."
+T00089,2026-10-13T00:37:00Z,2026-10-13T01:38:59Z,13/10/2026 01:38,email,coverage,K. Rao,3,2,N,Customer asked about claim status.
+T00573,2026-10-29T16:38:00Z,2026-10-29T19:22:58Z,2026-10-29 19:22,Email,claims,K. Rao,3,2,N,Callback requested on +91 98450 12345.
+T00049,16/10/2026 03:32,2026-10-16 08:18,16/10/2026 08:18,email,billing,S. Pai,,1,FALSE,"Duplicate premium charge, refund raised."
+T00052,2026-10-04 07:53,2026-10-04 08:16,2026-10-05T08:16:27Z,chat,coverage,R. Kamath,5,2,FALSE,Survey received.
+T00234,23/10/2026 16:36,23/10/2026 16:51,2026-10-23 16:51,CHAT,billing,S. Pai,,2,N,Explained out-of-network rules.
+T00576,2026-10-12T23:16:00Z,13/10/2026 08:20,2026-10-13 08:20,Email,coverage,R. Kamath,1,3,FALSE,Explained EOB line items.
+T00229,2026-10-30 11:01,30/10/2026 11:15,2026-10-30 11:15,Phone ,coverage,R. Kamath,5,1,no,Explained EOB line items.
+T00165,2026-10-15T19:30:00Z,15/10/2026 22:42,15/10/2026 22:42,Email,coverage,D. Shetty,,1,N,Follow-up sent to member.rk@example.com.
+T00434,2026-10-11 22:45,2026-10-11 23:36,2026-10-11T23:36:38Z,Email,access,M. Iyer,3,2,no,"Duplicate premium charge, refund raised."
+T00086,30/10/2026 02:13,2026-10-30T02:35:16Z,2026-10-30T02:35:16Z,CHAT,coverage,M. Iyer,2,2,no,Callback requested on +91 98450 12345.
+T00067,2026-10-31T16:18:00Z,31/10/2026 21:54,31/10/2026 21:54,Email,access,S. Pai,,2,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00098,30/10/2026 09:57,30/10/2026 10:07,2026-10-30T10:07:42Z,chat,claims,R. Kamath,N/A,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00495,2026-10-06T13:06:00Z,2026-10-06 13:13,06/10/2026 13:13,phone,billing,A. Nair,5,1,N,Callback requested on +91 98450 12345.
+T00013,2026-10-22 20:43,2026-10-22 22:01,2026-10-22T22:01:57Z,email,billing,S. Pai,3,1,N,Customer asked about claim status.
+T00413,31/10/2026 11:49,2026-10-31 11:54,31/10/2026 11:54,Chat ,coverage,A. Nair,3,1,yes,Explained EOB line items.
+T00287,15/10/2026 19:12,2026-10-15 19:16,2026-10-15T19:16:08Z,chat,coverage,R. Kamath,4,1,FALSE,Customer shared card 4111 1111 1111 1111 in chat.
+T00157,2026-10-23 11:08,2026-10-23 18:52,2026-10-23T18:52:03Z,email,billing,R. Kamath,3,1,no,Follow-up sent to member.rk@example.com.
+T00191,2026-10-06 02:11,2026-10-06T02:31:18Z,2026-10-06 02:31,chat,billing,A. Nair,1,1,no,"Duplicate premium charge, refund raised."
+T00186,2026-10-18 12:19,,18/10/2026 12:19,phone,access,K. Rao,5,1,TRUE,Explained EOB line items.
+T00388,2026-10-07 18:16,2026-10-07T18:21:53Z,2026-10-07 18:21,Phone ,access,S. Pai,N/A,2,N,Explained EOB line items.
+T00531,2026-10-27T06:49:00Z,27/10/2026 12:45,2026-10-27T12:45:22Z,email,billing,M. Iyer,N/A,1,N,Follow-up sent to member.rk@example.com.
+T00332,2026-10-03 18:18,03/10/2026 19:26,2026-10-03T19:26:42Z,email,claims,K. Rao,2,1,FALSE,Follow-up sent to member.rk@example.com.
+T00468,2026-10-30T20:53:00Z,31/10/2026 03:03,2026-10-31T03:03:39Z,Email,coverage,M. Iyer,5,1,no,Reset link sent after verification.
+T00322,2026-10-29T12:49:00Z,2026-10-29 13:55,29/10/2026 13:55,email,billing,R. Kamath,N/A,1,FALSE,Explained EOB line items.
+T00108,2026-10-11T09:39:00Z,2026-10-11 09:51,11/10/2026 09:51,Phone ,coverage,M. Iyer,,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00172,2026-10-02T20:28:00Z,02/10/2026 20:39,2026-10-02T20:39:22Z,CHAT,coverage,R. Kamath,,1,FALSE,Reset link sent after verification.
+T00462,2026-10-30T05:39:00Z,,30/10/2026 05:39,chat,coverage,D. Shetty,,1,FALSE,Follow-up sent to member.rk@example.com.
+T00222,2026-10-15T00:57:00Z,2026-10-15 01:13,15/10/2026 01:13,CHAT,access,R. Kamath,,3,yes,Explained out-of-network rules.
+T00519,31/10/2026 06:29,2026-10-31 06:41,31/10/2026 06:41,Chat ,coverage,K. Rao,,1,FALSE,Reset link sent after verification.
+T00253,2026-10-04 05:18,,2026-10-04 05:18,CHAT,claims,R. Kamath,5,1,FALSE,Explained out-of-network rules.
+T00142,2026-10-05 02:15,05/10/2026 02:26,2026-10-05 02:26,phone,claims,D. Shetty,,3,N,Reset link sent after verification.
+T00117,01/10/2026 12:32,01/10/2026 12:36,2026-10-01 12:36,phone,billing,K. Rao,3,1,no,Reset link sent after verification.
+T00263,2026-10-21 03:13,2026-10-21T03:18:19Z,21/10/2026 03:18,phone,billing,D. Shetty,4,1,TRUE,Reset link sent after verification.
+T00160,05/10/2026 23:05,2026-10-05T23:10:27Z,2026-10-05 23:10,CHAT,claims,A. Nair,,1,Y,Customer shared card 4111 1111 1111 1111 in chat.
+T00461,21/10/2026 02:22,21/10/2026 07:48,2026-10-21T07:48:19Z,email,billing,D. Shetty,,1,Y,Explained EOB line items.
+T00261,2026-10-30T02:15:00Z,2026-10-30T04:03:05Z,2026-10-30 04:03,email,coverage,M. Iyer,N/A,2,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00398,15/10/2026 11:00,2026-10-15 11:17,2026-10-15T11:17:15Z,phone,claims,R. Kamath,N/A,1,FALSE,Reset link sent after verification.
+T00236,2026-10-07 08:41,2026-10-07T08:48:27Z,2026-10-07T08:48:27Z,Phone ,billing,S. Pai,,1,N,Reset link sent after verification.
+T00071,16/10/2026 11:23,16/10/2026 11:31,2026-10-16T11:31:17Z,CHAT,billing,S. Pai,,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00475,2026-10-09 08:55,2026-10-09T09:08:02Z,2026-10-09 09:08,Phone ,billing,K. Rao,,1,FALSE,"Duplicate premium charge, refund raised."
+T00326,2026-10-21 11:33,21/10/2026 11:37,21/10/2026 11:37,Phone ,claims,S. Pai,N/A,1,N,Customer asked about claim status.
+T00053,2026-10-30 11:04,2026-10-30T11:20:25Z,2026-10-30T11:20:25Z,Phone ,billing,S. Pai,N/A,2,Y,Customer shared card 4111 1111 1111 1111 in chat.
+T00293,2026-10-21 11:08,2026-10-21 11:12,2026-10-21T11:12:52Z,CHAT,coverage,A. Nair,4,1,FALSE,Follow-up sent to member.rk@example.com.
+T00317,2026-10-14T11:00:00Z,2026-10-14T11:12:05Z,2026-10-14T11:12:05Z,Phone ,coverage,K. Rao,,2,TRUE,Follow-up sent to member.rk@example.com.
+T00353,01/10/2026 18:09,01/10/2026 18:29,2026-10-01 18:29,CHAT,coverage,R. Kamath,N/A,1,N,Explained out-of-network rules.
+T00551,06/10/2026 16:30,2026-10-06T16:38:08Z,2026-10-06T16:38:08Z,phone,billing,A. Nair,2,2,FALSE,Callback requested on +91 98450 12345.
+T00215,2026-10-01 15:04,,2026-10-01 15:04,email,coverage,R. Kamath,,1,FALSE,Follow-up sent to member.rk@example.com.
+T00145,2026-10-18 06:40,2026-10-18 09:25,2026-10-18 09:25,email,billing,A. Nair,3,1,TRUE,Callback requested on +91 98450 12345.
+T00010,2026-10-01T04:28:00Z,2026-10-01T04:43:13Z,2026-10-01T04:43:13Z,CHAT,claims,A. Nair,5,1,no,Follow-up sent to member.rk@example.com.
+T00482,2026-10-16 04:03,2026-10-16 04:16,16/10/2026 04:16,Chat ,access,A. Nair,3,1,N,Explained out-of-network rules.
+T00137,2026-10-27T16:29:00Z,2026-10-27T16:49:37Z,27/10/2026 16:49,CHAT,claims,R. Kamath,3,1,no,Explained out-of-network rules.
+T00472,22/10/2026 01:13,2026-10-22 07:53,2026-10-22 07:53,email,claims,M. Iyer,3,2,yes,Follow-up sent to member.rk@example.com.
+T00597,16/10/2026 20:15,16/10/2026 23:22,2026-10-16 23:22,email,claims,S. Pai,2,1,no,Callback requested on +91 98450 12345.
+T00525,07/10/2026 05:17,2026-10-07 05:25,07/10/2026 05:25,CHAT,coverage,M. Iyer,5,1,yes,Customer asked about claim status.
+T00141,2026-10-04 19:22,,2026-10-04T19:22:00Z,email,billing,D. Shetty,5,1,no,Explained EOB line items.
+T00246,2026-10-11 01:38,2026-10-11T02:45:32Z,2026-10-11 02:45,Email,access,K. Rao,,1,FALSE,Explained out-of-network rules.
+T00169,17/10/2026 01:09,17/10/2026 01:21,17/10/2026 01:21,CHAT,claims,S. Pai,5,1,N,Customer shared card 4111 1111 1111 1111 in chat.
+T00257,24/10/2026 14:02,2026-10-24T14:09:54Z,24/10/2026 14:09,Chat ,claims,R. Kamath,N/A,1,no,Customer asked about claim status.
+T00052,2026-10-04 07:53,2026-10-04 08:16,2026-10-04 08:16,chat,coverage,R. Kamath,,2,FALSE,Explained EOB line items.
+T00483,19/10/2026 18:04,2026-10-19T18:08:17Z,20/10/2026 18:08,phone,billing,M. Iyer,5,1,yes,Survey received.
+T00299,2026-10-15T19:08:00Z,2026-10-15 19:21,2026-10-15 19:21,chat,access,R. Kamath,5,1,no,Explained EOB line items.
+T00109,2026-10-05 10:53,2026-10-05T10:59:38Z,05/10/2026 10:59,phone,claims,R. Kamath,4,1,FALSE,Reset link sent after verification.
+T00292,2026-10-13T16:38:00Z,13/10/2026 16:51,2026-10-13T16:51:52Z,Chat ,claims,S. Pai,,1,FALSE,Explained EOB line items.
+T00522,26/10/2026 10:15,26/10/2026 10:22,26/10/2026 10:22,Phone ,access,S. Pai,N/A,1,no,Customer shared card 4111 1111 1111 1111 in chat.
+T00241,21/10/2026 15:36,2026-10-21T15:47:13Z,21/10/2026 15:47,phone,access,M. Iyer,2,3,N,Follow-up sent to member.rk@example.com.
